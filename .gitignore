@@ -10,3 +10,4 @@ video/voices/
 __pycache__/
 *.log
 !evidence/**/*.log
+!evidence/*/batch/
