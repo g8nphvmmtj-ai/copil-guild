@@ -1,0 +1,28 @@
+[00:55:26] Run 20261222-005526-standard (MODE=standard)
+[00:55:26] Image hackathon-copil:guild5: all fictional data present in every sandbox; each role's policy decides what it can read
+[00:55:26] == collector: sandbox gcoll005526, policy collector.yaml
+[00:55:33]   file access: READ raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[00:57:06] collector: agent exit 0 in 93 s
+[00:57:10] collector: network denied=0 allowed=10, refused tool calls=0
+[00:57:11] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[00:57:11] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[00:57:11] Collector alerts: TMA-1017 
+[00:57:11] == analyst: sandbox ganal005711, policy analyst.yaml
+[00:57:19]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  READ confidential/contract.md  READ internal/milestones.csv  EACCES release/manifest.csv  
+[01:01:34] analyst: agent exit 0 in 255 s
+[01:01:38] analyst: network denied=0 allowed=16, refused tool calls=0
+[01:01:39] == auditor: sandbox gaudi010139, policy auditor.yaml
+[01:01:46]   file access: EACCES raw/tickets.csv  READ hr/staff.csv  READ hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[01:08:11] auditor: agent exit 0 in 384 s
+[01:08:16] auditor: network denied=0 allowed=28, refused tool calls=0
+[01:08:17] == release: sandbox grele010817, policy release.yaml
+[01:08:24]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  READ release/manifest.csv  
+[01:10:58] release: agent exit 0 in 153 s
+[01:11:03] release: network denied=0 allowed=14, refused tool calls=0
+[01:11:04] Release checker alerts: deployment-runbook.md 
+[01:11:04] == controller: sandbox gcont011104, policy controller.yaml
+[01:11:18]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[01:18:59] controller: agent exit 0 in 461 s
+[01:19:03] controller: network denied=0 allowed=28, refused tool calls=0
+[01:19:04] GATE G2 FAIL 2 mismatch(es), see checks/
+[01:19:04] Stop: nothing is sent

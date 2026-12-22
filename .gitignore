@@ -9,3 +9,4 @@ video/preview/
 video/voices/
 __pycache__/
 *.log
+!evidence/**/*.log
