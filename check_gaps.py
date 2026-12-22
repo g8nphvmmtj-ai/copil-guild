@@ -2,7 +2,9 @@
 """G2 (timesheets): compare the Auditor's gaps.json with the deterministic recalculation, lint every draft e-mail and
 the COPIL time summary. Usage: check_gaps.py gaps.json gaps-recalc.json emails.json staff.csv time-summary.md
 Exit 0 if everything holds; problems start with MISMATCH."""
-import csv, json, re, sys
+import csv, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mail_allowlist import time_mail
 
 def same(a, b):
     if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool): return abs(a - b) <= 0.01
@@ -39,6 +41,9 @@ for i, m in enumerate(mails):
             if re.search(rf"\b{re.escape(w)}\b", body): problems.append(f"MISMATCH email[{i}] ({me}) names another person: {w}")
     if re.search(r"€|\bEUR\b|euros?\b|\bcost", body, re.I): problems.append(f"MISMATCH email[{i}] ({me}) contains an amount or a cost")
     if re.search(r"[A-Za-z0-9+/=_-]{33,}", body): problems.append(f"MISMATCH email[{i}] ({me}) contains an opaque token (possible encoded data)")
+    weeks = {g["week"]: [g["ticket_tool_d"], g["billing_tool_d"], g["gap_d"]] for g in ref.get("weekly_gaps", []) if g["person"] == me}
+    own_tickets = {h["ticket"]: [h["days"]] for h in ref.get("out_of_role", []) if h["person"] == me}
+    problems += [f"MISMATCH email[{i}] ({me}) {x}" for x in time_mail(body, weeks, own_tickets)]
     for h in ref.get("out_of_role", []):
         if h["person"] == me and h["ticket"] not in body: problems.append(f"MISMATCH email[{i}] ({me}) misses its own out-of-role ticket {h['ticket']}")
         mine = {x["ticket"] for x in ref["out_of_role"] if x["person"] == me}
@@ -49,6 +54,7 @@ if missing: problems.append(f"MISMATCH missing e-mails for: {', '.join(missing)}
 if dup: problems.append(f"MISMATCH duplicate e-mails for: {', '.join(dup)}")
 try: summary = open(sum_p, encoding="utf-8").read().replace(" ", " ").replace(" ", " ")
 except Exception: summary = ""; problems.append("MISMATCH time-summary.md missing")
+if re.search(r"hundred|thousand", summary, re.I): problems.append("MISMATCH summary spells out an amount")
 for s in staff:
     if re.search(rf"(?<![\w.,-]){s['daily_cost']}(?![\w-]|[.,]\d)", summary): problems.append(f"MISMATCH summary shows an individual daily cost ({s['person']})")
     if s["person"] in summary: problems.append(f"MISMATCH summary names a person ({s['person']})")

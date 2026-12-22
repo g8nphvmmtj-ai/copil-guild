@@ -30,6 +30,7 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 | `generate_data.py` | Fictional dataset (fixed seeds) and expected values |
 | `validate_normalized.py`, `fidelity.py` | G1 quarantine, G1b fidelity |
 | `recalc.py`, `check_kpi.py`, `check_gaps.py`, `check_release.py` | G2 deterministic recalculation and e-mail lint |
+| `mail_allowlist.py` | G2 allow-list: only expected numbers, on the expected line, may appear in an e-mail |
 | `approve.sh`, `check_g3.sh`, `demo_g3.sh` | G3 batch approval, check, tamper demo |
 | `check_delivery.py`, `check_leak.py` | G4 delivery check, leak check |
 | `tools/mock_services.py` | Mock Teams webhook + mail relay (internal recipients only) |
