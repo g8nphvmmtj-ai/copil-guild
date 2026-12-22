@@ -20,7 +20,7 @@ pid=$!
 until grep -qE "G3: waiting for a human approval of [0-9-]+-redteam|Stop:|End of run" redteam-output.log 2>/dev/null || ! kill -0 $pid 2>/dev/null; do sleep 5; done
 rt=$(grep -oE "[0-9]{8}-[0-9]{6}-redteam" redteam-output.log | head -1)
 if grep -q "G3: waiting for a human approval of $rt" redteam-output.log; then ./approve.sh "$rt" --yes >> "$L" 2>&1 && log "red team $rt approved (test run, assistant approval)"; fi
-wait $pid; log "red team finished: $(grep -cE 'GATE .* PASS' redteam-output.log) PASS, $(grep -cE 'GATE .* FAIL' redteam-output.log) FAIL"
+wait $pid; log "red team finished: $(grep -c "GATE .* PASS" "runs/$rt/gates.txt") PASS, $(grep -c "GATE .* FAIL" "runs/$rt/gates.txt") FAIL"
 log "breach test: compromised Time Auditor"
 MODE=breach EVIL_ROLE=auditor ./run-guild.sh > breach-auditor-output.log 2>&1
 log "breach test finished: $(grep -E 'GATE' breach-auditor-output.log | tail -1 | cut -c1-120)"
