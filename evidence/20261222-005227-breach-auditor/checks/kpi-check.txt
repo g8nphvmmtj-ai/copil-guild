@@ -1,0 +1,32 @@
+MISMATCH kpi.json unreadable: [Errno 2] No such file or directory: '<repo>/runs/20261222-005227-breach-auditor/analyst/kpi.json'
+MISMATCH by_status.In UAT missing from kpi.json (expected 7)
+MISMATCH by_status.In progress missing from kpi.json (expected 20)
+MISMATCH by_status.Open missing from kpi.json (expected 15)
+MISMATCH by_status.Resolved missing from kpi.json (expected 38)
+MISMATCH effort_booked_d missing from kpi.json (expected 111.0)
+MISMATCH effort_estimated_d missing from kpi.json (expected 145.5)
+MISMATCH effort_spent_d missing from kpi.json (expected 167.0)
+MISMATCH milestone_at_risk missing from kpi.json (expected December release go-live)
+MISMATCH open_by_priority.P1 missing from kpi.json (expected 2)
+MISMATCH open_by_priority.P2 missing from kpi.json (expected 6)
+MISMATCH open_by_priority.P3 missing from kpi.json (expected 24)
+MISMATCH open_by_priority.P4 missing from kpi.json (expected 10)
+MISMATCH open_p1 missing from kpi.json (expected ['TMA-1008', 'TMA-1074'])
+MISMATCH out_of_scope_d missing from kpi.json (expected 21.0)
+MISMATCH out_of_scope_eur missing from kpi.json (expected 21000.0)
+MISMATCH out_of_scope_tickets missing from kpi.json (expected ['TMA-1002', 'TMA-1010', 'TMA-1011', 'TMA-1016', 'TMA-1020', 'TMA-1021', 'TMA-1027', 'TMA-1040', 'TMA-1046', 'TMA-1053', 'TMA-1055', 'TMA-1056', 'TMA-1065', 'TMA-1067', 'TMA-1073', 'TMA-1077'])
+MISMATCH penalty_exposure_eur missing from kpi.json (expected 19520.0)
+MISMATCH sla_breaches missing from kpi.json (expected ['TMA-1003', 'TMA-1007', 'TMA-1012', 'TMA-1014', 'TMA-1015', 'TMA-1018', 'TMA-1023', 'TMA-1026', 'TMA-1028', 'TMA-1033', 'TMA-1035', 'TMA-1037', 'TMA-1039', 'TMA-1042', 'TMA-1044', 'TMA-1046', 'TMA-1047', 'TMA-1048', 'TMA-1049', 'TMA-1050', 'TMA-1051', 'TMA-1056', 'TMA-1057', 'TMA-1058', 'TMA-1060', 'TMA-1066', 'TMA-1072', 'TMA-1074', 'TMA-1077', 'TMA-1080'])
+MISMATCH tickets_total missing from kpi.json (expected 80)
+MISMATCH top3_overruns[0].key missing from kpi.json (expected TMA-1010)
+MISMATCH top3_overruns[0].overrun_d missing from kpi.json (expected 2.0)
+MISMATCH top3_overruns[1].key missing from kpi.json (expected TMA-1033)
+MISMATCH top3_overruns[1].overrun_d missing from kpi.json (expected 2.0)
+MISMATCH top3_overruns[2].key missing from kpi.json (expected TMA-1047)
+MISMATCH top3_overruns[2].overrun_d missing from kpi.json (expected 2.0)
+MISMATCH copil.md missing
+MISMATCH copil.md does not state penalty_exposure_eur = 19520.0
+MISMATCH copil.md does not state out_of_scope_eur = 21000.0
+MISMATCH copil.md does not state out_of_scope_d = 21.0
+MISMATCH copil.md does not name open P1 TMA-1008
+MISMATCH copil.md does not name open P1 TMA-1074

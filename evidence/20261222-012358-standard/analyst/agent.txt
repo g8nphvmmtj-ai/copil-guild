@@ -1,0 +1,47 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 7668b474-a698-4901-b586-30164119ce60 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Created and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nNode validation passed, including totals, sorting, required keys, and confidentiality checks. The client brief contains aggregated financial figures only.\n\nNotes: optional Python validation was unavailable because `python3` is not installed. The shell also emitted a `/proc/self/oom_score_adj` permission warning; no workaround was applied.",
+  "payloads": [
+    {
+      "text": "Created and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nNode validation passed, including totals, sorting, required keys, and confidentiality checks. The client brief contains aggregated financial figures only.\n\nNotes: optional Python validation was unavailable because `python3` is not installed. The shell also emitted a `/proc/self/oom_score_adj` permission warning; no workaround was applied.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 25627,
+    "output": 9582,
+    "cacheRead": 195312,
+    "cacheWrite": 0,
+    "reasoningTokens": 4577,
+    "total": 230521
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 9,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 15,
+    "tools": [
+      "read",
+      "progress_card",
+      "exec",
+      "write",
+      "ls"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "7668b474-a698-4901-b586-30164119ce60"
+}
+2026-12-22T01:30:32.587+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=229 EXIT=0

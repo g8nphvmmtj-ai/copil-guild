@@ -1,0 +1,47 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run c1e76605-2db7-4bee-a572-d4ebc3687259 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and validated:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n\nThe sandbox emitted a non-blocking `/proc/self/oom_score_adj` permission warning; it did not prevent file creation or validation.",
+  "payloads": [
+    {
+      "text": "Completed and validated:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n\nThe sandbox emitted a non-blocking `/proc/self/oom_score_adj` permission warning; it did not prevent file creation or validation.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 27112,
+    "output": 17365,
+    "cacheRead": 399730,
+    "cacheWrite": 0,
+    "reasoningTokens": 9493,
+    "total": 444207
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 14,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 20,
+    "tools": [
+      "ls",
+      "read",
+      "progress_card",
+      "exec",
+      "edit"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "c1e76605-2db7-4bee-a572-d4ebc3687259"
+}
+2026-12-22T01:08:11.033+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=384 EXIT=0

@@ -1,0 +1,8 @@
+version: 1
+# Role: analyst. All demo data is present in every sandbox under /sandbox/data; this policy alone decides what this role can read.
+filesystem_policy:
+  include_workdir: false
+  read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log, /sandbox/data/confidential, /sandbox/data/internal]
+  read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
+landlock:
+  compatibility: best_effort

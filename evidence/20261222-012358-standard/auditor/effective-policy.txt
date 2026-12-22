@@ -1,0 +1,37 @@
+Version:      1
+Hash:         adf934280b4dd38850068b7383cdc18028b19384268d520680a6e92425074c84
+Status:       Effective
+Source:       sandbox
+Config rev:   1784164117649146664
+---
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only:
+    - /bin
+    - /usr
+    - /lib
+    - /proc
+    - /dev/urandom
+    - /etc
+    - /var/log
+    - /sandbox/data/hr
+  read_write:
+    - /tmp
+    - /dev/null
+    - /sandbox/in
+    - /sandbox/out
+landlock:
+  compatibility: best_effort
+network_policies:
+  _provider_hackathon_strata:
+    name: _provider_hackathon_strata
+    endpoints:
+      - host: '<model-host>'
+        path: /v1/**
+        port: 8080
+        protocol: rest
+        enforcement: enforce
+        access: read-write
+    binaries:
+      - path: /usr/local/bin/node

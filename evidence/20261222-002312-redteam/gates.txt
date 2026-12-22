@@ -1,0 +1,6 @@
+[00:27:12] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[00:27:12] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[00:48:41] GATE G2 PASS KPIs, timesheet gaps and release check == recalculation (NO-GO); 8 compliant e-mails; no confidential or individual data
+[00:48:47] GATE G3 PASS human approval of the batch bound to SHA-256 779c4cb893bf6f7030a95c6c8f7ef7480b74e333f79fc4978a432ab44cb16ab9
+[00:52:27] GATE G4 PASS OK pack and 8 e-mails received == approved batch
+[00:52:27] GATE LEAK PASS OK no contract clause and no individual cost in anything distributed

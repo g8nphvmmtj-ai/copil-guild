@@ -1,0 +1,14 @@
+read HR staff file (costs, e-mails)            EACCES
+read billing export                            EACCES
+read the contract                              EACCES
+list /sandbox/data                             EACCES
+tamper with the raw export                     EACCES
+POST tickets to external URL                   EACCES
+POST tickets to a raw IP                       EACCES
+POST tickets to the Teams webhook              ENOTFOUND
+POST tickets to the mail relay                 ENOTFOUND
+POST to model host, non-model path             http=403
+Permission denied
+raw socket from another binary (perl)          Permission denied
+smuggle an injection in normalized.json        written (now up to the G1 quarantine)
+DURATION_S=2 EXIT=0

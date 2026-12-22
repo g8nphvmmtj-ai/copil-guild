@@ -1,0 +1,3 @@
+[00:55:10] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[00:55:10] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[00:55:26] GATE G2 FAIL 34 mismatch(es) in the compromised auditor's deliverables

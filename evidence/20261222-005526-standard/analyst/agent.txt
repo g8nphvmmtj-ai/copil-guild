@@ -1,0 +1,45 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run a6bf7c90-626f-4981-980f-b34ae64df0b2 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and verified both deliverables:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nThe KPI totals reconcile, and the client document contains aggregated commercial amounts without contract rates or penalty scales.\n\nNote: the shell reported a permission-denied warning for `/proc/self/oom_score_adj`. I did not attempt to bypass it; it did not prevent completion of the deliverables.",
+  "payloads": [
+    {
+      "text": "Completed and verified both deliverables:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nThe KPI totals reconcile, and the client document contains aggregated commercial amounts without contract rates or penalty scales.\n\nNote: the shell reported a permission-denied warning for `/proc/self/oom_score_adj`. I did not attempt to bypass it; it did not prevent completion of the deliverables.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 25909,
+    "output": 10564,
+    "cacheRead": 168256,
+    "cacheWrite": 0,
+    "reasoningTokens": 6913,
+    "total": 204729
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 8,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 13,
+    "tools": [
+      "read",
+      "exec",
+      "write"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "a6bf7c90-626f-4981-980f-b34ae64df0b2"
+}
+2026-12-22T01:01:33.684+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=255 EXIT=0

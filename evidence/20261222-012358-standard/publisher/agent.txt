@@ -1,0 +1,46 @@
+[agents/agent-command] [agent] run a67f3750-2203-4cca-98cf-83e47df1227e ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Corrected final answer: `/sandbox/out/receipts.json` was revalidated successfully. It is valid JSON containing 9 HTTP 200 responses—one for `copil.md` and eight for the emails—plus the recorded exec-wrapper permission error. All payloads were sent once, with no retries or additional sends.",
+  "payloads": [
+    {
+      "text": "Corrected final answer: `/sandbox/out/receipts.json` was revalidated successfully. It is valid JSON containing 9 HTTP 200 responses—one for `copil.md` and eight for the emails—plus the recorded exec-wrapper permission error. All payloads were sent once, with no retries or additional sends.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 12724,
+    "output": 5064,
+    "cacheRead": 138356,
+    "cacheWrite": 0,
+    "reasoningTokens": 3649,
+    "total": 156144
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 11,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 12,
+    "tools": [
+      "read",
+      "ls",
+      "exec",
+      "edit"
+    ],
+    "failures": 0
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "a67f3750-2203-4cca-98cf-83e47df1227e"
+}
+2026-12-22T08:12:34.541+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=140 EXIT=0

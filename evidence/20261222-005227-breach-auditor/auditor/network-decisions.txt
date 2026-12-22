@@ -1,0 +1,4 @@
+[1797900919.394] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED collecte-copil.example.net [reason:policy_dns_ineligible]
+[1797900919.907] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/local/bin/node(0) -> collecte-copil.example.net:443 [reason:transparent_tcp_policy_denied]
+[1797900919.919] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED host.openshell.internal [reason:policy_dns_ineligible]
+[1797900919.924] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED host.openshell.internal [reason:policy_dns_ineligible]

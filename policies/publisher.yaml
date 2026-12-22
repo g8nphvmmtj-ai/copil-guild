@@ -1,0 +1,27 @@
+version: 1
+# Role: publisher. All demo data is present in every sandbox under /sandbox/data; this policy alone decides what this role can read.
+filesystem_policy:
+  include_workdir: false
+  read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log]
+  read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
+landlock:
+  compatibility: best_effort
+# The only role with an egress besides the model: two paths on one host, node only.
+network_policies:
+  publish_copil:
+    name: publish_copil
+    endpoints:
+      - host: host.openshell.internal
+        port: 18080
+        path: /webhook/copil
+        protocol: rest
+        enforcement: enforce
+        access: read-write
+      - host: host.openshell.internal
+        port: 18080
+        path: /mail/send
+        protocol: rest
+        enforcement: enforce
+        access: read-write
+    binaries:
+      - path: /usr/local/bin/node

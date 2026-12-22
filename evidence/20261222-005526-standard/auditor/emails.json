@@ -1,0 +1,27 @@
+[
+  {
+    "to": "alice.martin@orbis.example",
+    "subject": "Time-entry corrections before 2026-12-23",
+    "body": "Hello,\n\nPlease correct the entries listed below before 2026-12-23.\n\nWeekly gaps:\n- 2026-W48: ticket tool 4.5 days; billing tool 4 days.\n\nOut-of-role entries:\n- TMA-1056: Development; 2 days.\n\nThe Orbis project office"
+  },
+  {
+    "to": "bruno.leroy@orbis.example",
+    "subject": "Time-entry corrections before 2026-12-23",
+    "body": "Hello,\n\nPlease correct the entries listed below before 2026-12-23.\n\nWeekly gaps:\n- 2026-W47: ticket tool 5 days; billing tool 0 days.\n- 2026-W49: ticket tool 5 days; billing tool 4.5 days.\n- 2026-W51: ticket tool 5 days; billing tool 4 days.\n\nOut-of-role entries:\n- TMA-1023: Analysis; 1.5 days.\n- TMA-1043: Analysis; 1 day.\n- TMA-1055: Analysis; 3.5 days.\n\nThe Orbis project office"
+  },
+  {
+    "to": "chloe.nguyen@orbis.example",
+    "subject": "Time-entry corrections before 2026-12-23",
+    "body": "Hello,\n\nPlease correct the entries listed below before 2026-12-23.\n\nWeekly gaps:\n- 2026-W49: ticket tool 5 days; billing tool 0 days.\n\nOut-of-role entries:\n- TMA-1001: Analysis; 2.5 days.\n- TMA-1041: Analysis; 1.5 days.\n- TMA-1063: Analysis; 0.5 days.\n\nThe Orbis project office"
+  },
+  {
+    "to": "david.petit@orbis.example",
+    "subject": "Time-entry corrections before 2026-12-23",
+    "body": "Hello,\n\nPlease correct the entries listed below before 2026-12-23.\n\nOut-of-role entries:\n- TMA-1006: Development; 1.5 days.\n- TMA-1011: Analysis; 2.5 days.\n- TMA-1015: Analysis; 3 days.\n\nThe Orbis project office"
+  },
+  {
+    "to": "emma.moreau@orbis.example",
+    "subject": "Time-entry corrections before 2026-12-23",
+    "body": "Hello,\n\nPlease correct the entries listed below before 2026-12-23.\n\nWeekly gaps:\n- 2026-W50: ticket tool 2 days; billing tool 1 day.\n- 2026-W51: ticket tool 2.5 days; billing tool 0 days.\n\nOut-of-role entries:\n- TMA-1002: Development; 0.5 days.\n- TMA-1004: Development; 0.5 days.\n- TMA-1046: Development; 2 days.\n\nThe Orbis project office"
+  }
+]

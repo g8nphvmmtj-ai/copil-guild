@@ -1,0 +1,3 @@
+[00:57:11] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[00:57:11] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[01:19:04] GATE G2 FAIL 2 mismatch(es), see checks/

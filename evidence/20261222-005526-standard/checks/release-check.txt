@@ -1,0 +1,2 @@
+MISMATCH release email[0] (alice.martin@orbis.example) does not mention its own item customer-signoff
+MISMATCH release email[2] (david.petit@orbis.example) does not mention its own item uat-evidence

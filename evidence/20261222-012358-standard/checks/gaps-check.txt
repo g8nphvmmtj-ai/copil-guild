@@ -1,0 +1,1 @@
+OK gaps.json == recalculation; 5 e-mails compliant (one internal recipient, own gaps only, no amount); summary has no individual data

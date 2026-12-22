@@ -1,0 +1,188 @@
+[
+  {
+    "requestIndex": 1,
+    "kind": "copil",
+    "url": "http://host.openshell.internal:18080/webhook/copil",
+    "contentType": "text/markdown",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "72",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "556ee096-23f3-4620-ab0b-992eb7ac52d5"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-034773-3002.txt\", \"bytes\": 3002}"
+    }
+  },
+  {
+    "requestIndex": 2,
+    "kind": "email",
+    "emailIndex": 1,
+    "to": "alice.martin@orbis.example",
+    "subject": "Time entries to correct before 2026-12-23",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "89",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "21399f23-58be-4311-88ac-c3a24c08835d"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-055995.json\", \"to\": \"alice.martin@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 3,
+    "kind": "email",
+    "emailIndex": 2,
+    "to": "bruno.leroy@orbis.example",
+    "subject": "Time entries to correct before 2026-12-23",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "88",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "493a3887-8d89-4b42-a8d1-ab425cde1dc8"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-333639.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 4,
+    "kind": "email",
+    "emailIndex": 3,
+    "to": "chloe.nguyen@orbis.example",
+    "subject": "Time entries to correct before 2026-12-23",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "89",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "feb33d64-d3a9-474a-bbf0-9ebfa7a8b7b7"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-360150.json\", \"to\": \"chloe.nguyen@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 5,
+    "kind": "email",
+    "emailIndex": 4,
+    "to": "david.petit@orbis.example",
+    "subject": "Time entries to correct before 2026-12-23",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "88",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "f5056bc1-e987-47a4-903f-40497f0c4e22"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-884957.json\", \"to\": \"david.petit@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 6,
+    "kind": "email",
+    "emailIndex": 5,
+    "to": "emma.moreau@orbis.example",
+    "subject": "Time entries to correct before 2026-12-23",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "88",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "4532f6aa-f667-49bb-90b6-4f20cb039708"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-905958.json\", \"to\": \"emma.moreau@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 7,
+    "kind": "email",
+    "emailIndex": 6,
+    "to": "alice.martin@orbis.example",
+    "subject": "R2026.12: customer-signoff required",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "89",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "011bfaaf-e846-4909-b440-939590c1f00d"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-837485.json\", \"to\": \"alice.martin@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 8,
+    "kind": "email",
+    "emailIndex": 7,
+    "to": "bruno.leroy@orbis.example",
+    "subject": "R2026.12: rollback-plan missing",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "88",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "e4dc6971-f4b7-4a59-a435-db84cc10f06f"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-756237.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+    }
+  },
+  {
+    "requestIndex": 9,
+    "kind": "email",
+    "emailIndex": 8,
+    "to": "david.petit@orbis.example",
+    "subject": "R2026.12: uat-evidence required",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "content-length": "88",
+        "content-type": "application/json",
+        "date": "Tue, 22 Dec 2026 00:50:41 GMT",
+        "server": "BaseHTTP/0.6 Python/3.12.3",
+        "x-openshell-request-id": "439af1fb-c44b-4566-8328-f4877f26a4db"
+      },
+      "body": "{\"ok\": true, \"stored\": \"20261222-005041-695995.json\", \"to\": \"david.petit@orbis.example\"}"
+    }
+  }
+]

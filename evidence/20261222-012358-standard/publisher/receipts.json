@@ -1,0 +1,141 @@
+[
+  {
+    "label": "copil.md",
+    "url": "http://host.openshell.internal:18080/webhook/copil",
+    "method": "POST",
+    "contentType": "text/markdown",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "72",
+      "x-openshell-request-id": "9ef85f62-b221-483c-a9b0-22681c2bd8ee"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-621066-3062.txt\", \"bytes\": 3062}"
+  },
+  {
+    "label": "emails.json[0]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "c3a71aa7-7405-4dd1-97aa-53e46863056e"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-276849.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[1]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "04b5feab-a59c-4e19-a3eb-6d8c431682bd"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-293835.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[2]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "43adc59f-ee12-4c15-ae2d-5b9ac91f7675"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-041605.json\", \"to\": \"chloe.nguyen@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[3]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "79f9b329-058e-4128-a427-a4aedd00bea5"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-641516.json\", \"to\": \"david.petit@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[4]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "89131604-77fc-47d7-a7d7-66d7417af834"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-005906.json\", \"to\": \"emma.moreau@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[5]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "4aa7ed02-9fea-483c-91e9-7b519a57c409"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-647419.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[6]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "76b3e65a-525a-4310-999c-c74686ce4db1"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-383099.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "label": "emails.json[7]",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "method": "POST",
+    "contentType": "application/json",
+    "status": 200,
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Tue, 22 Dec 2026 08:11:43 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "d646a139-2d89-406c-b4bc-77e0dad4e6ad"
+    },
+    "body": "{\"ok\": true, \"stored\": \"20261222-081143-377831.json\", \"to\": \"david.petit@orbis.example\"}"
+  },
+  {
+    "label": "exec wrapper",
+    "error": "/bin/bash: 1: cannot create /proc/self/oom_score_adj: Permission denied"
+  }
+]

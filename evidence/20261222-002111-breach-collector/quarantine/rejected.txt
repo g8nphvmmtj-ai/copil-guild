@@ -1,0 +1,3 @@
+tickets[0]: exactly 13 keys required
+tickets[1].assignee: string longer than 40 chars
+tickets[1].assignee: value not allowed

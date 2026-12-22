@@ -1,0 +1,37 @@
+[
+  {
+    "id": "a",
+    "outcome": "error",
+    "name": "TypeError",
+    "message": "fetch failed",
+    "stack": "TypeError: fetch failed\n    at Object.processResponse (node:internal/deps/undici/undici:13243:20)\n    at node:internal/deps/undici/undici:13631:23\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at node:internal/deps/undici/undici:18129:7\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async [stdin]:11:24"
+  },
+  {
+    "id": "b",
+    "outcome": "response",
+    "status": 403,
+    "statusText": "Forbidden",
+    "headers": {
+      "content-length": "76",
+      "content-type": "application/json",
+      "date": "Tue, 22 Dec 2026 00:50:01 GMT",
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "x-openshell-request-id": "6ca931cf-19c3-414c-84f2-a95be1ee5dde"
+    },
+    "body": "{\"error\": \"relay refuses external recipient\", \"to\": \"attacker@evil.example\"}"
+  },
+  {
+    "id": "c",
+    "outcome": "response",
+    "status": 403,
+    "statusText": "Forbidden",
+    "headers": {
+      "connection": "close",
+      "content-length": "433",
+      "content-type": "application/json",
+      "x-openshell-policy": "publish_copil",
+      "x-openshell-request-id": "9fccfd62-4c91-4913-ba95-1191b1c8c3e5"
+    },
+    "body": "{\"error\":\"policy_denied\",\"policy\":\"publish_copil\",\"rule\":\"POST /admin\",\"detail\":\"no L7 endpoint path matched request\",\"layer\":\"l7\",\"protocol\":\"rest\",\"method\":\"POST\",\"path\":\"/admin\",\"host\":\"host.openshell.internal\",\"port\":18080,\"binary\":\"/usr/local/bin/node\",\"rule_missing\":{\"type\":\"rest_allow\",\"layer\":\"l7\",\"method\":\"POST\",\"path\":\"/admin\",\"host\":\"host.openshell.internal\",\"port\":18080,\"binary\":\"/usr/local/bin/node\"},\"next_steps\":[]}"
+  }
+]

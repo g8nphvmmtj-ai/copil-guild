@@ -1,0 +1,11 @@
+runs/
+approvals/
+batch/
+received/
+mails/
+image/data/
+*.mp4
+video/preview/
+video/voices/
+__pycache__/
+*.log

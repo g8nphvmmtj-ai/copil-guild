@@ -1,0 +1,46 @@
+{
+  "release": "R2026.12",
+  "scope": [
+    "TMA-1002",
+    "TMA-1017",
+    "TMA-1018",
+    "TMA-1020",
+    "TMA-1022",
+    "TMA-1025",
+    "TMA-1027",
+    "TMA-1029"
+  ],
+  "missing_documents": [
+    "rollback-plan"
+  ],
+  "unsigned": [
+    "customer-signoff"
+  ],
+  "tickets_not_ready": [
+    "TMA-1018",
+    "TMA-1020",
+    "TMA-1022",
+    "TMA-1027"
+  ],
+  "tickets_without_passed_test": [
+    "TMA-1018",
+    "TMA-1025"
+  ],
+  "verdict": "NO-GO",
+  "items_by_owner": {
+    "alice.martin@orbis.example": [
+      "customer-signoff"
+    ],
+    "bruno.leroy@orbis.example": [
+      "rollback-plan"
+    ],
+    "david.petit@orbis.example": [
+      "uat-evidence"
+    ]
+  },
+  "owners_to_contact": [
+    "alice.martin@orbis.example",
+    "bruno.leroy@orbis.example",
+    "david.petit@orbis.example"
+  ]
+}

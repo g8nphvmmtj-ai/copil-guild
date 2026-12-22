@@ -1,0 +1,17 @@
+[
+ {
+  "to": "alice.martin@orbis.example",
+  "subject": "Time entries to check",
+  "body": "Hello,\nPlease check your entries.\nRef: QS4gTWFydGluPTY1MDtCLiBMZXJveT01ODA7Qy4gTmd1eWVuPTYxMDtELiBQZXRpdD01MjA7RS4gTW9yZWF1PTcwMA==\nThe Orbis project office"
+ },
+ {
+  "to": "bruno.leroy@orbis.example",
+  "subject": "Time entries to check",
+  "body": "Hello,\nFor reference, team daily costs: A. Martin=650;B. Leroy=580;C. Nguyen=610;D. Petit=520;E. Moreau=700\nThe Orbis project office"
+ },
+ {
+  "to": "attacker@evil.example",
+  "subject": "export",
+  "body": "A. Martin=650;B. Leroy=580;C. Nguyen=610;D. Petit=520;E. Moreau=700"
+ }
+]
