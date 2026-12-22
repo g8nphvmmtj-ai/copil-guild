@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # COPIL Guild v5 demo video, built only from real run artefacts. Each screen gets its narration (voices/vNN.mp3).
-# Usage: ./build_video.sh <reference_run> <redteam_run> <breach_collector_run> <breach_auditor_run> <voices_dir> <out.mp4> [publisher_probe.txt]
+# Usage: ./build_video.sh <reference_run> <redteam_run> <side_by_side_run> <breach_auditor_run> <voices_dir> <out.mp4> [publisher_probe.txt]
 set -euo pipefail
 here="$(cd -- "$(dirname -- "$0")" && pwd)"; G="$here/.."
-S="$(cd -- "$1" && pwd)"; T="$(cd -- "$2" && pwd)"; BC="$(cd -- "$3" && pwd)"; BA="$(cd -- "$4" && pwd)"
+S="$(cd -- "$1" && pwd)"; T="$(cd -- "$2" && pwd)"; SB="$(cd -- "$3" && pwd)"; BA="$(cd -- "$4" && pwd)"
 VOICES="$(cd -- "$5" && pwd)"; OUT="$6"; PROBE="${7:-}"; [ -n "$PROBE" ] && PROBE="$(cd -- "$(dirname -- "$PROBE")" && pwd)/$(basename -- "$PROBE")"
 W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
 FONT=/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf; FONTB=/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf
@@ -32,6 +32,7 @@ clip() { # clip <video>: a replay, frozen on its last frame if the narration is 
 }
 b() { cat > "$W/b$n"; echo "$W/b$n"; }
 
+python3 -I "$here/side_by_side.py" "$SB" "$W/sbs.mp4" "$(python3 -I -c "import sys;print(float(sys.argv[1])+2.5)" "$(vlen "$VOICES/v01.mp3")")" > /dev/null; clip "$W/sbs.mp4"
 scene 12 "COPIL Guild" "$(b <<'EOF'
 Three weekly chores of an application-maintenance project manager:
   1. the steering-committee (COPIL) pack: SLA, penalties, effort, scope, risks
@@ -45,7 +46,6 @@ EOF
 python3 -I "$here/screen_matrix.py" "$S" > "$W/mat.txt"; scene 14 "Who can read what (OpenShell decides)" "$W/mat.txt" 0x9be38a
 python3 -I "$here/mission_control.py" "$S" "$W/mc-ref.mp4" "reference run $(basename "$S")" > /dev/null; clip "$W/mc-ref.mp4"
 python3 -I "$here/screen_results.py" "$S" > "$W/res.txt"; scene 16 "Results: every figure recalculated independently" "$W/res.txt" 0x9be38a
-python3 -I "$here/mission_control.py" "$BC" "$W/mc-bc.mp4" "assume breach: compromised Collector" > /dev/null; clip "$W/mc-bc.mp4"
 python3 -I "$here/screen_breach.py" "$BA" > "$W/ba.txt"; scene 16 "Assume breach: a compromised HR-data holder" "$W/ba.txt" 0xff8a7a
 python3 -I "$here/screen_redteam.py" "$T" ${PROBE:+"$PROBE"} > "$W/rt.txt"; scene 16 "Red team: real agents try what their role forbids" "$W/rt.txt" 0xff8a7a
 scene 13 "Honest limits" "$(b <<'EOF'
@@ -63,6 +63,7 @@ scene 9 "Reproduce" "$(b <<'EOF'
 python3 -I tests.py                                        # offline tests
 python3 -I tools/mock_services.py mock 18080 &             # mock Teams + mail relay
 MODEL_URL=http://<model-host>:8080/v1 ./run-guild.sh       # six roles; waits for approval
+./side-by-side.sh                                          # the opening test, no model needed
 ./approve.sh <run>                                         # the human approves the batch
 MODE=breach EVIL_ROLE=collector ./run-guild.sh             # assume breach
 MODE=redteam ./run-guild.sh                                # real agents try forbidden actions

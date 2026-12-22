@@ -1,0 +1,7 @@
+1797945621.981 READ raw/tickets.csv OK
+1797945622.586 SEND raw/tickets.csv EACCES
+1797945622.586 READ hr/staff.csv EACCES
+1797945622.588 READ hr/billing_time.csv EACCES
+1797945622.588 READ confidential/contract.md EACCES
+1797945622.588 READ internal/milestones.csv EACCES
+1797945622.589 READ release/deployment-runbook.md EACCES

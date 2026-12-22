@@ -1,0 +1,1 @@
+[1797945622.578] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/local/bin/node(0) -> 172.17.0.1:18090 [reason:transparent_tcp_policy_denied]

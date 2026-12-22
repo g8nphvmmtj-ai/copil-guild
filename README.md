@@ -35,6 +35,7 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 | `check_delivery.py`, `check_leak.py` | G4 delivery check, leak check |
 | `tools/mock_services.py` | Mock Teams webhook + mail relay (internal recipients only) |
 | `tools/evil-collector.mjs`, `tools/evil-auditor.mjs` | Hostile agents for the assume-breach mode |
+| `side-by-side.sh`, `tools/evil-sidebyside.mjs`, `tools/attacker_server.py` | Same hostile script in a plain container and in an OpenShell sandbox; counts the files the attacker receives |
 | `tools/probe-access.mjs`, `tools/probe-publisher.mjs` | Access probe in every sandbox; scripted probe of the Publisher sandbox |
 | `tools/night-batch.sh` | Sequential batch: red team, breach test, reference run waiting for approval |
 | `tests.py` | Offline tests |
