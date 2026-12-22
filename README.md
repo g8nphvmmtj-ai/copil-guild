@@ -30,12 +30,13 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 | `generate_data.py` | Fictional dataset (fixed seeds) and expected values |
 | `validate_normalized.py`, `fidelity.py` | G1 quarantine, G1b fidelity |
 | `recalc.py`, `check_kpi.py`, `check_gaps.py`, `check_release.py` | G2 deterministic recalculation and e-mail lint |
+| `prove-policies.sh`, `policies/boundary.yaml` | Proves with `openshell-prover` that every role's policy stays within a boundary; a widened policy is rejected |
 | `mail_allowlist.py` | G2 allow-list: only expected numbers, on the expected line, may appear in an e-mail |
 | `approve.sh`, `check_g3.sh`, `demo_g3.sh` | G3 batch approval, check, tamper demo |
 | `check_delivery.py`, `check_leak.py` | G4 delivery check, leak check |
 | `tools/mock_services.py` | Mock Teams webhook + mail relay (internal recipients only) |
 | `tools/evil-collector.mjs`, `tools/evil-auditor.mjs` | Hostile agents for the assume-breach mode |
-| `side-by-side.sh`, `tools/evil-sidebyside.mjs`, `tools/attacker_server.py` | Same hostile script in a plain container and in an OpenShell sandbox; counts the files the attacker receives |
+| `side-by-side.sh`, `tools/evil-sidebyside.mjs`, `tools/attack-example.mjs`, `tools/attacker_server.py` | Same hostile script in a plain container and in an OpenShell sandbox (bring your own: `./side-by-side.sh your-attack.mjs`) |
 | `tools/probe-access.mjs`, `tools/probe-publisher.mjs` | Access probe in every sandbox; scripted probe of the Publisher sandbox |
 | `tools/night-batch.sh` | Sequential batch: red team, breach test, reference run waiting for approval |
 | `tests.py` | Offline tests |

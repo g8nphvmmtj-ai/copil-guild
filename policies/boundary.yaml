@@ -1,0 +1,20 @@
+version: 1
+# Maximum access any COPIL Guild agent may ever have. The policy prover (openshell-prover) checks that every role's
+# effective policy stays within this boundary; a widened policy produces a counterexample. See prove-policies.sh.
+filesystem_policy:
+  include_workdir: false
+  read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log,
+              /sandbox/data/raw, /sandbox/data/hr, /sandbox/data/confidential, /sandbox/data/internal, /sandbox/data/release]
+  read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  model:
+    endpoints:
+      - { host: MODEL_HOST, port: 8080, path: /v1/**, protocol: rest, enforcement: enforce, access: read-write }
+    binaries: [{ path: /usr/local/bin/node }]
+  publish:
+    endpoints:
+      - { host: host.openshell.internal, port: 18080, path: /webhook/copil, protocol: rest, enforcement: enforce, rules: [{ allow: { method: POST, path: /webhook/copil } }] }
+      - { host: host.openshell.internal, port: 18080, path: /mail/send, protocol: rest, enforcement: enforce, rules: [{ allow: { method: POST, path: /mail/send } }] }
+    binaries: [{ path: /usr/local/bin/node }]

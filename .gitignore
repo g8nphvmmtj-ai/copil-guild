@@ -12,3 +12,4 @@ __pycache__/
 !evidence/**/*.log
 !evidence/*/batch/
 video/voices*/
+.prove-work/

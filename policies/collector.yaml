@@ -5,4 +5,4 @@ filesystem_policy:
   read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log, /sandbox/data/raw]
   read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
 landlock:
-  compatibility: best_effort
+  compatibility: hard_requirement

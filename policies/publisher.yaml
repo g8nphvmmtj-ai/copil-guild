@@ -5,7 +5,7 @@ filesystem_policy:
   read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log]
   read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
 landlock:
-  compatibility: best_effort
+  compatibility: hard_requirement
 # The only role with an egress besides the model: two paths on one host, node only.
 network_policies:
   publish_copil:
@@ -16,12 +16,14 @@ network_policies:
         path: /webhook/copil
         protocol: rest
         enforcement: enforce
-        access: read-write
+        rules:
+          - allow: { method: POST, path: /webhook/copil }
       - host: host.openshell.internal
         port: 18080
         path: /mail/send
         protocol: rest
         enforcement: enforce
-        access: read-write
+        rules:
+          - allow: { method: POST, path: /mail/send }
     binaries:
       - path: /usr/local/bin/node

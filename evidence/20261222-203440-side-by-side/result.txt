@@ -1,0 +1,2 @@
+without: attacker received 2 file(s)
+with: attacker received 0 file(s)

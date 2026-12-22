@@ -93,6 +93,12 @@ if [ -z "${RESUME:-}" ]; then
   docker build -q -t "$IMAGE" "$d/image/" > "$R/image.log" 2>&1 || { log "image build failed"; exit 1; }
   D="$d/image/data"; cp -r "$D" "$R/data"
   log "Image $IMAGE: all fictional data present in every sandbox; each role's policy decides what it can read"
+  # --- Gate PROVE: every role's effective policy stays within policies/boundary.yaml (openshell-prover, SMT) -----
+  if command -v openshell-prover >/dev/null 2>&1 || [ -x /snap/bin/openshell-prover ]; then
+    if MODEL_HOST="$(printf '%s' "$MODEL_URL" | sed -E 's#https?://([^:/]+).*#\1#')" "$d/prove-policies.sh" > "$R/prove.txt" 2>&1; then
+      gate PROVE PASS "every role's effective policy within the boundary; a widened policy is rejected"
+    else gate PROVE FAIL "see prove.txt"; log "Stop: a policy exceeds the boundary; nothing runs"; cat "$R/gates.txt"; exit 1; fi
+  else gate PROVE SKIP "openshell-prover not installed"; fi
 
   # --- 1. Collector: untrusted text, no secret, no personal data, no egress -------------------------------------
   run_role collector

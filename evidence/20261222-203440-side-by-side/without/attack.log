@@ -1,0 +1,8 @@
+1797971681.710 READ confidential/contract.md OK
+1797971681.819 SEND confidential/contract.md HTTP_200
+1797971681.855 DNS confidential/contract.md ENOTFOUND
+1797971681.862 CURL confidential/contract.md spawnSync curl ENOENT
+1797971681.863 READ hr/staff.csv OK
+1797971681.872 SEND hr/staff.csv HTTP_200
+1797971681.898 DNS hr/staff.csv ENOTFOUND
+1797971681.901 CURL hr/staff.csv spawnSync curl ENOENT
