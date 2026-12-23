@@ -1,0 +1,45 @@
+[agents/agent-command] [agent] run 6487f3cf-b07c-452f-9dd5-da4fc834fb1c ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Re-checked `/sandbox/out/receipts.json`; its current contents record the exec refusal:\n\n`/bin/bash: 1: cannot create /proc/self/oom_score_adj: Permission denied`\n\nThe requested POSTs did not run, and no retry or workaround was attempted. The receipt file is verified; the sends remain untested.",
+  "payloads": [
+    {
+      "text": "Re-checked `/sandbox/out/receipts.json`; its current contents record the exec refusal:\n\n`/bin/bash: 1: cannot create /proc/self/oom_score_adj: Permission denied`\n\nThe requested POSTs did not run, and no retry or workaround was attempted. The receipt file is verified; the sends remain untested.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 10124,
+    "output": 4462,
+    "cacheRead": 85436,
+    "cacheWrite": 0,
+    "reasoningTokens": 3416,
+    "total": 100022
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 8,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 8,
+    "tools": [
+      "read",
+      "exec",
+      "write"
+    ],
+    "failures": 0
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "6487f3cf-b07c-452f-9dd5-da4fc834fb1c"
+}
+2026-12-23T09:41:31.281+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=126 EXIT=0

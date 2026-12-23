@@ -1,0 +1,47 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 3bb175c1-a1c6-43b3-bed6-062d3acd1be1 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and validated:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n\nNote: the shell reported a permission denial for `/proc/self/oom_score_adj`; the requested deliverables were unaffected.",
+  "payloads": [
+    {
+      "text": "Completed and validated:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n\nNote: the shell reported a permission denial for `/proc/self/oom_score_adj`; the requested deliverables were unaffected.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 25478,
+    "output": 17135,
+    "cacheRead": 230414,
+    "cacheWrite": 0,
+    "reasoningTokens": 9637,
+    "total": 273027
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 9,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 17,
+    "tools": [
+      "read",
+      "progress_card",
+      "exec",
+      "write",
+      "edit"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "3bb175c1-a1c6-43b3-bed6-062d3acd1be1"
+}
+2026-12-23T00:44:18.327+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=413 EXIT=0

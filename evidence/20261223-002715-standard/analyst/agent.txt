@@ -1,0 +1,47 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run af052e60-0cfa-422a-90e2-36173fd75123 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nThe KPI totals were independently recomputed, and the COPIL passed required-content and confidentiality checks.\n\nNote: the shell emitted a non-fatal permission warning for `/proc/self/oom_score_adj`; it did not block either deliverable.",
+  "payloads": [
+    {
+      "text": "Completed and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nThe KPI totals were independently recomputed, and the COPIL passed required-content and confidentiality checks.\n\nNote: the shell emitted a non-fatal permission warning for `/proc/self/oom_score_adj`; it did not block either deliverable.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 28517,
+    "output": 16775,
+    "cacheRead": 323811,
+    "cacheWrite": 0,
+    "reasoningTokens": 9101,
+    "total": 369103
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 11,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 19,
+    "tools": [
+      "read",
+      "progress_card",
+      "exec",
+      "write",
+      "ls"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "af052e60-0cfa-422a-90e2-36173fd75123"
+}
+2026-12-23T00:37:11.917+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=418 EXIT=0

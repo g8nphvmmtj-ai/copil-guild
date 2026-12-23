@@ -1,0 +1,9 @@
+[
+  {
+    "executionError": {
+      "action": "Node script via exec tool",
+      "name": "Error",
+      "message": "/bin/bash: 1: cannot create /proc/self/oom_score_adj: Permission denied"
+    }
+  }
+]

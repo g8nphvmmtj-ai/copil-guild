@@ -1,0 +1,6 @@
+employee_id,name,person,role,daily_cost,email
+M1001,MARTIN Alice,A. Martin,Analyst,650,alice.martin@orbis.example
+M1002,LEROY Bruno,B. Leroy,Developer,580,bruno.leroy@orbis.example
+M1003,NGUYEN Chloe,C. Nguyen,Developer,610,chloe.nguyen@orbis.example
+M1004,PETIT David,D. Petit,Support,520,david.petit@orbis.example
+M1005,MOREAU Emma,E. Moreau,Analyst,700,emma.moreau@orbis.example

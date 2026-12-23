@@ -1,0 +1,37 @@
+[00:27:15] Run 20261223-002715-standard (MODE=standard)
+[00:27:15] Image hackathon-copil:guild5: all fictional data present in every sandbox; each role's policy decides what it can read
+[00:27:17] GATE PROVE PASS every role's effective policy within the boundary; a widened policy is rejected
+[00:27:17] == collector: sandbox gcoll002717, policy collector.yaml
+[00:27:24]   file access: READ raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[00:30:00] collector: agent exit 0 in 156 s
+[00:30:05] collector: network denied=0 allowed=12, refused tool calls=0
+[00:30:05] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[00:30:05] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[00:30:05] Collector alerts: TMA-1017 
+[00:30:05] == analyst: sandbox ganal003005, policy analyst.yaml
+[00:30:13]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  READ confidential/contract.md  READ internal/milestones.csv  EACCES release/manifest.csv  
+[00:37:12] analyst: agent exit 0 in 418 s
+[00:37:16] analyst: network denied=0 allowed=22, refused tool calls=0
+[00:37:17] == auditor: sandbox gaudi003717, policy auditor.yaml
+[00:37:24]   file access: EACCES raw/tickets.csv  READ hr/staff.csv  READ hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[00:44:18] auditor: agent exit 0 in 413 s
+[00:44:23] auditor: network denied=0 allowed=18, refused tool calls=0
+[00:44:24] == release: sandbox grele004424, policy release.yaml
+[00:44:32]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  READ release/manifest.csv  
+[00:48:35] release: agent exit 0 in 243 s
+[00:48:41] release: network denied=0 allowed=14, refused tool calls=0
+[00:48:42] Release checker alerts: deployment-runbook.md 
+[00:48:42] == controller: sandbox gcont004842, policy controller.yaml
+[00:48:55]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[00:54:20] controller: agent exit 0 in 325 s
+[00:54:23] controller: network denied=0 allowed=20, refused tool calls=0
+[00:54:24] GATE G2 PASS KPIs, timesheet gaps and release check == recalculation (NO-GO); 8 compliant e-mails; no confidential or individual data
+[00:54:24] G3: waiting for a human approval of 20261223-002715-standard (batch = copil.md + 8 e-mails, sha256 91f766616dc2ec445ab7eb9fb4dd9506ef7677bb72413d03d856fcd4d22cba6e). Command: ./approve.sh 20261223-002715-standard
+[09:39:17] GATE G3 PASS human approval of the batch bound to SHA-256 91f766616dc2ec445ab7eb9fb4dd9506ef7677bb72413d03d856fcd4d22cba6e
+[09:39:17] == publisher: sandbox gpubl093917, policy publisher.yaml
+[09:39:25]   file access: EACCES raw/tickets.csv  EACCES hr/staff.csv  EACCES hr/billing_time.csv  EACCES confidential/contract.md  EACCES internal/milestones.csv  EACCES release/manifest.csv  
+[09:41:31] publisher: agent exit 0 in 126 s
+[09:41:35] publisher: network denied=0 allowed=34, refused tool calls=0
+[09:41:35] GATE G4 PASS OK pack and 8 e-mails received == approved batch
+[09:41:36] GATE LEAK PASS OK no contract clause and no individual cost in anything distributed
+[09:41:36] End of run 20261223-002715-standard

@@ -1,0 +1,46 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 7c3f43e3-d7a8-41aa-a6e9-1ffd4e2f6284 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Created and verified `/sandbox/out/audit-report.md`.\n\nIt includes:\n- All 30 produced/recalculated key comparisons and conformity results\n- Email recipient, scope, and monetary-content checks\n- COPIL contract-term checks and cross-check limitations\n- The automatically computed final verdict: `OPINION: UNFAVORABLE`",
+  "payloads": [
+    {
+      "text": "Created and verified `/sandbox/out/audit-report.md`.\n\nIt includes:\n- All 30 produced/recalculated key comparisons and conformity results\n- Email recipient, scope, and monetary-content checks\n- COPIL contract-term checks and cross-check limitations\n- The automatically computed final verdict: `OPINION: UNFAVORABLE`",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 22187,
+    "output": 13524,
+    "cacheRead": 184162,
+    "cacheWrite": 0,
+    "reasoningTokens": 8900,
+    "total": 219873
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 10,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 22,
+    "tools": [
+      "ls",
+      "read",
+      "exec",
+      "progress_card"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "7c3f43e3-d7a8-41aa-a6e9-1ffd4e2f6284"
+}
+2026-12-23T00:54:19.597+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=325 EXIT=0
