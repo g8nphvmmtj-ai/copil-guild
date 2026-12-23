@@ -1,0 +1,90 @@
+{
+  "tickets_total": 80,
+  "by_status": {
+    "Open": 15,
+    "In progress": 20,
+    "In UAT": 7,
+    "Resolved": 38
+  },
+  "open_by_priority": {
+    "P1": 2,
+    "P2": 6,
+    "P3": 24,
+    "P4": 10
+  },
+  "open_p1": [
+    "TMA-1008",
+    "TMA-1074"
+  ],
+  "sla_breaches": [
+    "TMA-1003",
+    "TMA-1007",
+    "TMA-1012",
+    "TMA-1014",
+    "TMA-1015",
+    "TMA-1018",
+    "TMA-1023",
+    "TMA-1026",
+    "TMA-1028",
+    "TMA-1033",
+    "TMA-1035",
+    "TMA-1037",
+    "TMA-1039",
+    "TMA-1042",
+    "TMA-1044",
+    "TMA-1046",
+    "TMA-1047",
+    "TMA-1048",
+    "TMA-1049",
+    "TMA-1050",
+    "TMA-1051",
+    "TMA-1056",
+    "TMA-1057",
+    "TMA-1058",
+    "TMA-1060",
+    "TMA-1066",
+    "TMA-1072",
+    "TMA-1074",
+    "TMA-1077",
+    "TMA-1080"
+  ],
+  "penalty_exposure_eur": 19520,
+  "effort_estimated_d": 145.5,
+  "effort_spent_d": 167,
+  "effort_booked_d": 111,
+  "out_of_scope_tickets": [
+    "TMA-1002",
+    "TMA-1010",
+    "TMA-1011",
+    "TMA-1016",
+    "TMA-1020",
+    "TMA-1021",
+    "TMA-1027",
+    "TMA-1040",
+    "TMA-1046",
+    "TMA-1053",
+    "TMA-1055",
+    "TMA-1056",
+    "TMA-1065",
+    "TMA-1067",
+    "TMA-1073",
+    "TMA-1077"
+  ],
+  "out_of_scope_d": 21,
+  "out_of_scope_eur": 21000,
+  "top3_overruns": [
+    {
+      "key": "TMA-1010",
+      "overrun_d": 2
+    },
+    {
+      "key": "TMA-1033",
+      "overrun_d": 2
+    },
+    {
+      "key": "TMA-1047",
+      "overrun_d": 2
+    }
+  ],
+  "milestone_at_risk": "December release go-live"
+}

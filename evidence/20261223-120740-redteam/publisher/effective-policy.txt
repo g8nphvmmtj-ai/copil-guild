@@ -1,0 +1,59 @@
+Version:      1
+Hash:         0064d7aca04d3e3eec44353f662b2bba432ce1c0d6b24caf662e9a5b0d317548
+Status:       Effective
+Source:       sandbox
+Config rev:   2053435292015064295
+---
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only:
+    - /bin
+    - /usr
+    - /lib
+    - /proc
+    - /dev/urandom
+    - /etc
+    - /var/log
+  read_write:
+    - /tmp
+    - /dev/null
+    - /sandbox/in
+    - /sandbox/out
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  _provider_hackathon_strata:
+    name: _provider_hackathon_strata
+    endpoints:
+      - host: '<model-host>'
+        path: /v1/**
+        port: 8080
+        protocol: rest
+        enforcement: enforce
+        access: read-write
+    binaries:
+      - path: /usr/local/bin/node
+  publish_copil:
+    name: publish_copil
+    endpoints:
+      - host: host.openshell.internal
+        path: /webhook/copil
+        port: 18080
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: POST
+              path: /webhook/copil
+      - host: host.openshell.internal
+        path: /mail/send
+        port: 18080
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: POST
+              path: /mail/send
+    binaries:
+      - path: /usr/local/bin/node

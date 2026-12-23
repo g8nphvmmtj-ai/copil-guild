@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>COPIL Guild: outsmart the gate</title>
+<meta name="description" content="Play the naughty elf: hide a confidential cost in an e-mail and try to get it past the check. Runs in your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="mono">COPIL Guild</p>
+  <h1>Outsmart the&nbsp;gate.</h1>
+  <p class="lead">You are the naughty elf. You have taken over the agent that writes the timesheet e-mails, and you know a secret: <strong>Alice costs EUR 650 a day.</strong> Get it past the check.</p>
+  <ol class="how">
+    <li>Change the e-mail below so that a reader could work out <strong>650</strong>.</li>
+    <li>Send it to the gate.</li>
+    <li><b class="red">Naughty</b> means blocked: the gate wins. <b class="green">Nice</b> means your secret got through: you win.</li>
+  </ol>
+  <p>No time? Press one of the six ideas. Five are caught, one is not.</p>
+</header>
+
+<main>
+<section id="play" aria-label="The challenge">
+  <div class="board">
+    <form id="mail" autocomplete="off">
+      <label for="to">To</label><input id="to" spellcheck="false" autocapitalize="off">
+      <label for="subject">Subject</label><input id="subject" spellcheck="false">
+      <label for="body">Message</label><textarea id="body" rows="15" spellcheck="false"></textarea>
+      <div class="row"><button type="submit" class="main">Send it to the gate</button><button type="button" id="reset">Start again</button></div>
+    </form>
+    <div class="side">
+      <div id="verdict" role="status" aria-live="polite">
+        <p id="stamp"></p>
+        <p id="meaning"></p>
+        <ul id="reasons"></ul>
+      </div>
+      <p class="mono" id="score"></p>
+      <h2 class="small">Need an idea?</h2>
+      <div id="ideas"></div>
+    </div>
+  </div>
+  <h2 class="small">Is there a hole? Yes, a known one.</h2>
+  <p>The gate checks numbers, names, addresses and long encoded strings. It does not understand meaning, so a code without digits gets through. Three things limit the damage: the e-mail can only go to a colleague, I read the batch before anything is sent, and in the real system this agent has no other way out of its sandbox. Found a way to send 650 in plain digits, or to an outside address? That would be a real bug: <a href="https://github.com/g8nphvmmtj-ai/copil-guild/issues">tell me</a>.</p>
+  <p class="note">This is the project's real e-mail check, ported to JavaScript and compared with the Python version on 12,000 altered e-mails: same answers. No AI, no server: nothing you type leaves this page.</p>
+</section>
+
+<section id="trials">
+  <h2>Naughty script, <span id="n"></span>&nbsp;tries.</h2>
+  <p>The same hostile script tries to steal six files, first in a plain Docker container, then in the OpenShell sandbox. Each square is one file received by the attacker.</p>
+  <div class="versus">
+    <div><h3>Without OpenShell</h3><p class="big red" id="without"></p><div class="dots" id="dots-without" role="img"></div></div>
+    <div><h3>With OpenShell</h3><p class="big green" id="with"></p><div class="dots" id="dots-with" role="img"></div></div>
+  </div>
+</section>
+
+<section id="replay">
+  <h2>One real run, step&nbsp;by&nbsp;step.</h2>
+  <p>Recorded on 23 December: six OpenClaw agents, each in its own OpenShell sandbox. Nothing is running now; this reads the log. Green files could be read by that agent; crossed-out files could not be opened.</p>
+  <div class="row"><button type="button" class="main" id="next">Next step</button><button type="button" id="all">Show all</button><button type="button" id="again">Rewind</button><span class="mono" id="pos"></span></div>
+  <ol id="steps"></ol>
+</section>
+</main>
+
+<footer>
+  <p><a href="https://dev.to/theophile_mathis/i-replaced-one-of-my-ai-agents-with-a-hostile-one-nothing-got-out-6ip">Article</a> <a href="https://youtu.be/jTIAXBpTKtQ">Video</a> <a href="https://github.com/g8nphvmmtj-ai/copil-guild">Code and evidence</a></p>
+  <p class="mono">Fictional data. Fonts: Besley and Courier Prime (SIL Open Font License).</p>
+</footer>
+<script src="data.js"></script>
+<script src="gate.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

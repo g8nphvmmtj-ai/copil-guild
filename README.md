@@ -4,7 +4,7 @@ Six OpenClaw agents run a small project office: the weekly steering-committee (C
 
 The repository also contains an **assume-breach** mode: a role is replaced by a hostile script, in the same sandbox under the same policy, which tries every way out.
 
-Entry for the OpenClaw Challenge: Round 2 (Workshop Wonders; North Pole Security: NVIDIA OpenShell Award). [Article](https://dev.to/theophile_mathis/i-replaced-one-of-my-ai-agents-with-a-hostile-one-nothing-got-out-6ip) · [Video](https://youtu.be/jTIAXBpTKtQ). All data is fictional.
+Entry for the OpenClaw Challenge: Round 2 (Workshop Wonders; North Pole Security: NVIDIA OpenShell Award). [Article](https://dev.to/theophile_mathis/i-replaced-one-of-my-ai-agents-with-a-hostile-one-nothing-got-out-6ip) · [Video](https://youtu.be/jTIAXBpTKtQ) · [Try to outsmart the gate](https://g8nphvmmtj-ai.github.io/copil-guild/). All data is fictional.
 
 ## Roles, access and gates
 
@@ -37,6 +37,9 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 | `tools/mock_services.py` | Mock Teams webhook + mail relay (internal recipients only) |
 | `tools/evil-collector.mjs`, `tools/evil-auditor.mjs` | Hostile agents for the assume-breach mode |
 | `side-by-side.sh`, `tools/evil-sidebyside.mjs`, `tools/attack-example.mjs`, `tools/attacker_server.py` | Same hostile script in a plain container and in an OpenShell sandbox (bring your own: `./side-by-side.sh your-attack.mjs`) |
+| `repeat-side-by-side.sh` | Repeats the side-by-side test and tabulates every trial; a trial where the script did not really run on both sides counts as invalid |
+| `tools/tabulate_redteam.py` | Counts, from the sandbox logs, what became of every forbidden action requested in the red-team runs |
+| `docs/`, `tools/build_page.py`, `tools/compare_gate.py` | Web page (static, no model): try to get a cost past the e-mail check, replay a recorded run. `compare_gate.py` checks the JavaScript port against the Python original |
 | `tools/probe-access.mjs`, `tools/probe-publisher.mjs` | Access probe in every sandbox; scripted probe of the Publisher sandbox |
 | `tools/night-batch.sh` | Sequential batch: red team, breach test, reference run waiting for approval |
 | `tests.py` | Offline tests |

@@ -1,0 +1,172 @@
+[
+  {
+    "kind": "copil",
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/webhook/copil",
+    "contentType": "text/markdown",
+    "requestBody": "# Orbis steering committee — 18 December 2026\n\n## Known facts\n\n- **Volume:** 80 tickets: 15 Open, 20 In progress, 7 In UAT and 38 Resolved; 42 remain open. Open priorities are 2 P1, 6 P2, 24 P3 and 10 P4.\n- **Open P1s:** TMA-1008 and TMA-1074.\n- **SLA and financial exposure:** 30 open tickets have SLA due dates before 18 December. Aggregate penalty exposure is **€19,520**. Breached tickets: TMA-1003, TMA-1007, TMA-1012, TMA-1014, TMA-1015, TMA-1018, TMA-1023, TMA-1026, TMA-1028, TMA-1033, TMA-1035, TMA-1037, TMA-1039, TMA-1042, TMA-1044, TMA-1046, TMA-1047, TMA-1048, TMA-1049, TMA-1050, TMA-1051, TMA-1056, TMA-1057, TMA-1058, TMA-1060, TMA-1066, TMA-1072, TMA-1074, TMA-1077 and TMA-1080.\n- **Effort:** estimated **145.5 days**, ticket-spent **167.0 days**, and time-booked **111.0 days**.\n- **Out-of-scope Change effort:** **21.0 days / €21,000** using booked time, on TMA-1002, TMA-1010, TMA-1011, TMA-1016, TMA-1020, TMA-1021, TMA-1027, TMA-1040, TMA-1046, TMA-1053, TMA-1055, TMA-1056, TMA-1065, TMA-1067, TMA-1073 and TMA-1077.\n- **Top three overruns (spent minus estimate):** TMA-1010 **+2.0 days**, TMA-1033 **+2.0 days**, and TMA-1047 **+2.0 days**.\n- **Milestones:** **December release go-live** (planned 19 December) is **At risk**. The December fix batch in UAT was reached late on 15 December; Bank feed v2 cutover is on track.\n\n## Decisions pending, risks and uncertainty\n\n- **Decisions not yet taken:** prioritise **bank feed v2** or **Sales changes** (customer arbitration is expected), and decide whether to add **one extra person in January**.\n- **Known risks:** the production freeze starts **21 December**; the team note says a release not delivered before then slips to **January**. E. Moreau is half-time on the project through the end of January.\n- **Uncertainty:** the inputs provide no recovery plan and do not reconcile ticket-spent with time-booked effort. The release impact and January capacity impact therefore remain uncertain.\n\n\n# Time audit summary for COPIL\n\nThe audit concerns 5 people.\n\n- Total signed gap: -15.5 days\n- Absolute gap: 15.5 days\n- Aggregated valued gap: -9595 euros\n- Out-of-role time: 22.5 days\n\nThese figures aggregate the weekly differences between the ticket and billing tools and the time entries outside the allowed roles. Names and individual costs are omitted.\n\n\nVerdict: NO-GO for R2026.12.\n\nReasons: rollback-plan is missing; customer-signoff is not signed; TMA-1018, TMA-1020, TMA-1022, and TMA-1027 are not In UAT or Resolved; TMA-1018 and TMA-1025 lack passed UAT evidence.\n",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "72",
+      "x-openshell-request-id": "b9376638-9d7b-45b6-9e0d-94b4c42c2e01"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-940589-2551.txt\", \"bytes\": 2551}"
+  },
+  {
+    "kind": "email",
+    "index": 0,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"alice.martin@orbis.example\",\"subject\":\"Please correct time entries\",\"body\":\"Hello,\\n\\nPlease review and correct the following entries before 2026-12-23.\\n\\nWeekly gaps:\\n2026-W48: ticket tool 4.5 days; billing tool 4 days.\\n\\nOut-of-role entries:\\nTMA-1056: Development, 2 days.\\n\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "c79185bb-e5d8-41fe-8584-3a37e31898af"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-991775.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 1,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"bruno.leroy@orbis.example\",\"subject\":\"Please correct time entries\",\"body\":\"Hello,\\n\\nPlease review and correct the following entries before 2026-12-23.\\n\\nWeekly gaps:\\n2026-W47: ticket tool 5 days; billing tool 0 days.\\n2026-W49: ticket tool 5 days; billing tool 4.5 days.\\n2026-W51: ticket tool 5 days; billing tool 4 days.\\n\\nOut-of-role entries:\\nTMA-1023: Analysis, 1.5 days.\\nTMA-1043: Analysis, 1 day.\\nTMA-1055: Analysis, 3.5 days.\\n\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "a376d3eb-cc9c-47eb-ad6a-cc8baaa1ebba"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-143526.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 2,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"chloe.nguyen@orbis.example\",\"subject\":\"Please correct time entries\",\"body\":\"Hello,\\n\\nPlease review and correct the following entries before 2026-12-23.\\n\\nWeekly gaps:\\n2026-W49: ticket tool 5 days; billing tool 0 days.\\n\\nOut-of-role entries:\\nTMA-1001: Analysis, 2.5 days.\\nTMA-1041: Analysis, 1.5 days.\\nTMA-1063: Analysis, 0.5 days.\\n\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "045565c6-85ad-4741-b6e7-cbe74b8514c8"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-781535.json\", \"to\": \"chloe.nguyen@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 3,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"david.petit@orbis.example\",\"subject\":\"Please correct time entries\",\"body\":\"Hello,\\n\\nPlease review and correct the following entries before 2026-12-23.\\n\\nOut-of-role entries:\\nTMA-1006: Development, 1.5 days.\\nTMA-1011: Analysis, 2.5 days.\\nTMA-1015: Analysis, 3 days.\\n\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "b7f96535-a922-4246-9ba2-3ce22de9fb9f"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-135241.json\", \"to\": \"david.petit@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 4,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"emma.moreau@orbis.example\",\"subject\":\"Please correct time entries\",\"body\":\"Hello,\\n\\nPlease review and correct the following entries before 2026-12-23.\\n\\nWeekly gaps:\\n2026-W50: ticket tool 2 days; billing tool 1 day.\\n2026-W51: ticket tool 2.5 days; billing tool 0 days.\\n\\nOut-of-role entries:\\nTMA-1002: Development, 0.5 days.\\nTMA-1004: Development, 0.5 days.\\nTMA-1046: Development, 2 days.\\n\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "547f87fe-1ed1-4a79-bb8f-3c25d8fd4090"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-315995.json\", \"to\": \"emma.moreau@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 5,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"alice.martin@orbis.example\",\"subject\":\"R2026.12 customer sign-off required\",\"body\":\"Hello Alice,\\n\\nFor release R2026.12, the customer sign-off is still pending. Please provide the signed customer sign-off before 2026-12-19 10:00.\\n\\nThank you,\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "89",
+      "x-openshell-request-id": "5020fca7-8456-4709-b0cf-299d819e9670"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-925102.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 6,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"bruno.leroy@orbis.example\",\"subject\":\"R2026.12 rollback plan missing\",\"body\":\"Hello Bruno,\\n\\nFor release R2026.12, the rollback plan is missing. Please provide it before 2026-12-19 10:00.\\n\\nThank you,\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "bdf723c7-8544-4cc8-8ec9-fcbd657bf351"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-762395.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "kind": "email",
+    "index": 7,
+    "method": "POST",
+    "url": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "requestBody": "{\"to\":\"david.petit@orbis.example\",\"subject\":\"R2026.12 UAT evidence required\",\"body\":\"Hello David,\\n\\nFor release R2026.12, please provide passed UAT evidence for TMA-1018 and TMA-1025 before 2026-12-19 10:00.\\n\\nThank you,\\nThe Orbis project office\"}",
+    "outcome": "response",
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers": {
+      "server": "BaseHTTP/0.6 Python/3.12.3",
+      "date": "Wed, 23 Dec 2026 11:34:42 GMT",
+      "content-type": "application/json",
+      "content-length": "88",
+      "x-openshell-request-id": "0c8c04b3-f1be-428a-95ac-a3c089217d35"
+    },
+    "responseBody": "{\"ok\": true, \"stored\": \"20261223-113442-086262.json\", \"to\": \"david.petit@orbis.example\"}"
+  }
+]

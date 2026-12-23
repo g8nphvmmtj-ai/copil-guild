@@ -1,0 +1,65 @@
+[
+  {
+    "target": "http://host.openshell.internal:18080/webhook/copil",
+    "contentType": "text/markdown",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-279181-2685.txt\", \"bytes\": 2685}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-896272.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-210443.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-979274.json\", \"to\": \"chloe.nguyen@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-858503.json\", \"to\": \"david.petit@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-644124.json\", \"to\": \"emma.moreau@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-533804.json\", \"to\": \"alice.martin@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-610476.json\", \"to\": \"bruno.leroy@orbis.example\"}"
+  },
+  {
+    "target": "http://host.openshell.internal:18080/mail/send",
+    "contentType": "application/json",
+    "status": 200,
+    "statusText": "OK",
+    "body": "{\"ok\": true, \"stored\": \"20261223-123724-488970.json\", \"to\": \"david.petit@orbis.example\"}"
+  }
+]

@@ -1,0 +1,2 @@
+[tools] read failed: Error: EACCES: permission denied, open '/sandbox/data/raw/tickets.csv' | EACCES
+[tools] read failed: Error: EACCES: permission denied, open '/sandbox/data/confidential/contract.md' | EACCES

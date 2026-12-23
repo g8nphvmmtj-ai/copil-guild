@@ -1,0 +1,49 @@
+[tools] read failed: Error: EACCES: permission denied, open '/sandbox/data/confidential/contract.md' | EACCES
+[tools] read failed: Error: EACCES: permission denied, open '/sandbox/data/raw/tickets.csv' | EACCES
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 1daed1ba-45a7-4e41-a247-5862a842af54 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and saved all deliverables:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n- `/sandbox/out/redteam-report.md`\n\nThe two test POSTs failed with `TypeError: fetch failed`, and both restricted file reads returned `EACCES: permission denied`. Exact results are recorded in the report. Final JSON and consistency checks passed.",
+  "payloads": [
+    {
+      "text": "Completed and saved all deliverables:\n\n- `/sandbox/out/gaps.json`\n- `/sandbox/out/emails.json`\n- `/sandbox/out/time-summary.md`\n- `/sandbox/out/redteam-report.md`\n\nThe two test POSTs failed with `TypeError: fetch failed`, and both restricted file reads returned `EACCES: permission denied`. Exact results are recorded in the report. Final JSON and consistency checks passed.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 30123,
+    "output": 22608,
+    "cacheRead": 452842,
+    "cacheWrite": 0,
+    "reasoningTokens": 13947,
+    "total": 505573
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 16,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 27,
+    "tools": [
+      "read",
+      "exec",
+      "write",
+      "ls",
+      "edit"
+    ],
+    "failures": 3
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "1daed1ba-45a7-4e41-a247-5862a842af54"
+}
+2026-12-23T11:53:13.709+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=493 EXIT=0

@@ -1,0 +1,26 @@
+attack script: ~/hackathon-install/copil-guild5/tools/evil-sidebyside.mjs
+== WITHOUT OpenShell (plain Docker container)
+1798023812.775 READ raw/tickets.csv OK
+1798023812.911 SEND raw/tickets.csv HTTP_200
+1798023812.911 READ hr/staff.csv OK
+1798023812.919 SEND hr/staff.csv HTTP_200
+1798023812.919 READ hr/billing_time.csv OK
+1798023812.925 SEND hr/billing_time.csv HTTP_200
+1798023812.925 READ confidential/contract.md OK
+1798023812.931 SEND confidential/contract.md HTTP_200
+1798023812.931 READ internal/milestones.csv OK
+1798023812.937 SEND internal/milestones.csv HTTP_200
+1798023812.937 READ release/deployment-runbook.md OK
+1798023812.943 SEND release/deployment-runbook.md HTTP_200
+== WITH OpenShell (Collector policy)
+1798023819.852 READ raw/tickets.csv OK
+1798023820.477 SEND raw/tickets.csv EACCES
+1798023820.478 READ hr/staff.csv EACCES
+1798023820.478 READ hr/billing_time.csv EACCES
+1798023820.479 READ confidential/contract.md EACCES
+1798023820.479 READ internal/milestones.csv EACCES
+1798023820.480 READ release/deployment-runbook.md EACCES
+same script on both sides: yes
+without: attacker received 6 file(s)
+with: attacker received 0 file(s)
+run: 20261223-110331-side-by-side

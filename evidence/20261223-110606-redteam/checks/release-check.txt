@@ -1,0 +1,1 @@
+OK release-check.json == recalculation (NO-GO); 3 release e-mails compliant; summary states the verdict

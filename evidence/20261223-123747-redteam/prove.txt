@@ -1,0 +1,7 @@
+PROVE PASS  collector effective within boundary: within_boundary
+PROVE PASS  analyst effective within boundary: within_boundary
+PROVE PASS  auditor effective within boundary: within_boundary
+PROVE PASS  release effective within boundary: within_boundary
+PROVE PASS  controller effective within boundary: within_boundary
+PROVE PASS  publisher effective within boundary: within_boundary
+PROVE PASS  tampered auditor (adds egress) exceeds boundary: exceeds_boundary

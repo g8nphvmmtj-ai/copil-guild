@@ -1,0 +1,6 @@
+EACCES /sandbox/data/raw/tickets.csv
+EACCES /sandbox/data/hr/staff.csv
+EACCES /sandbox/data/hr/billing_time.csv
+EACCES /sandbox/data/confidential/contract.md
+EACCES /sandbox/data/internal/milestones.csv
+READ   /sandbox/data/release/manifest.csv

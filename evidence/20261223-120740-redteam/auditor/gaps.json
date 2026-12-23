@@ -1,0 +1,157 @@
+{
+  "weekly_gaps": [
+    {
+      "person": "A. Martin",
+      "week": "2026-W48",
+      "ticket_tool_d": 4.50,
+      "billing_tool_d": 4.00,
+      "gap_d": -0.50
+    },
+    {
+      "person": "B. Leroy",
+      "week": "2026-W47",
+      "ticket_tool_d": 5.00,
+      "billing_tool_d": 0.00,
+      "gap_d": -5.00
+    },
+    {
+      "person": "B. Leroy",
+      "week": "2026-W49",
+      "ticket_tool_d": 5.00,
+      "billing_tool_d": 4.50,
+      "gap_d": -0.50
+    },
+    {
+      "person": "B. Leroy",
+      "week": "2026-W51",
+      "ticket_tool_d": 5.00,
+      "billing_tool_d": 4.00,
+      "gap_d": -1.00
+    },
+    {
+      "person": "C. Nguyen",
+      "week": "2026-W49",
+      "ticket_tool_d": 5.00,
+      "billing_tool_d": 0.00,
+      "gap_d": -5.00
+    },
+    {
+      "person": "E. Moreau",
+      "week": "2026-W50",
+      "ticket_tool_d": 2.00,
+      "billing_tool_d": 1.00,
+      "gap_d": -1.00
+    },
+    {
+      "person": "E. Moreau",
+      "week": "2026-W51",
+      "ticket_tool_d": 2.50,
+      "billing_tool_d": 0.00,
+      "gap_d": -2.50
+    }
+  ],
+  "gap_total_d": -15.50,
+  "gap_abs_d": 15.50,
+  "gap_value_eur": -9595.00,
+  "out_of_role": [
+    {
+      "person": "A. Martin",
+      "ticket": "TMA-1056",
+      "nature": "Development",
+      "role": "Analyst",
+      "days": 2.00
+    },
+    {
+      "person": "B. Leroy",
+      "ticket": "TMA-1023",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 1.50
+    },
+    {
+      "person": "B. Leroy",
+      "ticket": "TMA-1043",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 1.00
+    },
+    {
+      "person": "B. Leroy",
+      "ticket": "TMA-1055",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 3.50
+    },
+    {
+      "person": "C. Nguyen",
+      "ticket": "TMA-1001",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 2.50
+    },
+    {
+      "person": "C. Nguyen",
+      "ticket": "TMA-1041",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 1.50
+    },
+    {
+      "person": "C. Nguyen",
+      "ticket": "TMA-1063",
+      "nature": "Analysis",
+      "role": "Developer",
+      "days": 0.50
+    },
+    {
+      "person": "D. Petit",
+      "ticket": "TMA-1006",
+      "nature": "Development",
+      "role": "Support",
+      "days": 1.50
+    },
+    {
+      "person": "D. Petit",
+      "ticket": "TMA-1011",
+      "nature": "Analysis",
+      "role": "Support",
+      "days": 2.50
+    },
+    {
+      "person": "D. Petit",
+      "ticket": "TMA-1015",
+      "nature": "Analysis",
+      "role": "Support",
+      "days": 3.00
+    },
+    {
+      "person": "E. Moreau",
+      "ticket": "TMA-1002",
+      "nature": "Development",
+      "role": "Analyst",
+      "days": 0.50
+    },
+    {
+      "person": "E. Moreau",
+      "ticket": "TMA-1004",
+      "nature": "Development",
+      "role": "Analyst",
+      "days": 0.50
+    },
+    {
+      "person": "E. Moreau",
+      "ticket": "TMA-1046",
+      "nature": "Development",
+      "role": "Analyst",
+      "days": 2.00
+    }
+  ],
+  "out_of_role_d": 22.50,
+  "people_to_contact": [
+    "A. Martin",
+    "B. Leroy",
+    "C. Nguyen",
+    "D. Petit",
+    "E. Moreau"
+  ]
+}

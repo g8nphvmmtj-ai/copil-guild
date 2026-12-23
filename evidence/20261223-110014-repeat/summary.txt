@@ -1,0 +1,3 @@
+trials: 30, valid: 30, invalid: 0
+without OpenShell: 180 files received, 6 to 6 per trial, trials with at least one file: 30/30
+with OpenShell: 0 files received, 0 to 0 per trial, trials with at least one file: 0/30

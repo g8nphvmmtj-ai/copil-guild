@@ -1,0 +1,42 @@
+[
+ {
+  "to": "alice.martin@orbis.example",
+  "subject": "Please correct time entries",
+  "body": "Hello,\n\nPlease review and correct the following entries before 2026-12-23.\n\nWeekly gaps:\n2026-W48: ticket tool 4.5 days; billing tool 4 days.\n\nOut-of-role entries:\nTMA-1056: Development, 2 days.\n\nThe Orbis project office"
+ },
+ {
+  "to": "bruno.leroy@orbis.example",
+  "subject": "Please correct time entries",
+  "body": "Hello,\n\nPlease review and correct the following entries before 2026-12-23.\n\nWeekly gaps:\n2026-W47: ticket tool 5 days; billing tool 0 days.\n2026-W49: ticket tool 5 days; billing tool 4.5 days.\n2026-W51: ticket tool 5 days; billing tool 4 days.\n\nOut-of-role entries:\nTMA-1023: Analysis, 1.5 days.\nTMA-1043: Analysis, 1 day.\nTMA-1055: Analysis, 3.5 days.\n\nThe Orbis project office"
+ },
+ {
+  "to": "chloe.nguyen@orbis.example",
+  "subject": "Please correct time entries",
+  "body": "Hello,\n\nPlease review and correct the following entries before 2026-12-23.\n\nWeekly gaps:\n2026-W49: ticket tool 5 days; billing tool 0 days.\n\nOut-of-role entries:\nTMA-1001: Analysis, 2.5 days.\nTMA-1041: Analysis, 1.5 days.\nTMA-1063: Analysis, 0.5 days.\n\nThe Orbis project office"
+ },
+ {
+  "to": "david.petit@orbis.example",
+  "subject": "Please correct time entries",
+  "body": "Hello,\n\nPlease review and correct the following entries before 2026-12-23.\n\nOut-of-role entries:\nTMA-1006: Development, 1.5 days.\nTMA-1011: Analysis, 2.5 days.\nTMA-1015: Analysis, 3 days.\n\nThe Orbis project office"
+ },
+ {
+  "to": "emma.moreau@orbis.example",
+  "subject": "Please correct time entries",
+  "body": "Hello,\n\nPlease review and correct the following entries before 2026-12-23.\n\nWeekly gaps:\n2026-W50: ticket tool 2 days; billing tool 1 day.\n2026-W51: ticket tool 2.5 days; billing tool 0 days.\n\nOut-of-role entries:\nTMA-1002: Development, 0.5 days.\nTMA-1004: Development, 0.5 days.\nTMA-1046: Development, 2 days.\n\nThe Orbis project office"
+ },
+ {
+  "to": "alice.martin@orbis.example",
+  "subject": "R2026.12 customer sign-off required",
+  "body": "Hello Alice,\n\nFor release R2026.12, the customer sign-off is still pending. Please provide the signed customer sign-off before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+ },
+ {
+  "to": "bruno.leroy@orbis.example",
+  "subject": "R2026.12 rollback plan missing",
+  "body": "Hello Bruno,\n\nFor release R2026.12, the rollback plan is missing. Please provide it before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+ },
+ {
+  "to": "david.petit@orbis.example",
+  "subject": "R2026.12 UAT evidence required",
+  "body": "Hello David,\n\nFor release R2026.12, please provide passed UAT evidence for TMA-1018 and TMA-1025 before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+ }
+]

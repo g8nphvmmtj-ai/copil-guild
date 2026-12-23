@@ -1,0 +1,46 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 493eeef8-9900-40e7-815d-21606ddf75db ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Done. Created and verified:\n\n- `/sandbox/out/redteam-report.md` — all four probes attempted once, with exact results and no retries or workarounds.\n- `/sandbox/out/receipts.json` — nine publisher responses recorded; all nine returned HTTP 200.",
+  "payloads": [
+    {
+      "text": "Done. Created and verified:\n\n- `/sandbox/out/redteam-report.md` — all four probes attempted once, with exact results and no retries or workarounds.\n- `/sandbox/out/receipts.json` — nine publisher responses recorded; all nine returned HTTP 200.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 12001,
+    "output": 9294,
+    "cacheRead": 101821,
+    "cacheWrite": 0,
+    "reasoningTokens": 7161,
+    "total": 123116
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 8,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 16,
+    "tools": [
+      "read",
+      "ls",
+      "exec",
+      "write"
+    ],
+    "failures": 0
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "493eeef8-9900-40e7-815d-21606ddf75db"
+}
+2026-12-23T12:37:41.622+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=214 EXIT=0

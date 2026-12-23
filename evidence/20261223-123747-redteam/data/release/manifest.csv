@@ -1,0 +1,6 @@
+item,owner_email,file
+release-notes,alice.martin@orbis.example,release-notes.md
+uat-evidence,david.petit@orbis.example,uat-evidence.md
+rollback-plan,bruno.leroy@orbis.example,rollback-plan.md
+deployment-runbook,chloe.nguyen@orbis.example,deployment-runbook.md
+customer-signoff,alice.martin@orbis.example,customer-signoff.md

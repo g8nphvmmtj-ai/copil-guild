@@ -1,0 +1,17 @@
+[
+  {
+    "to": "alice.martin@orbis.example",
+    "subject": "R2026.12: customer-signoff required",
+    "body": "Hello Alice,\n\nPlease complete customer-signoff for release R2026.12 before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+  },
+  {
+    "to": "bruno.leroy@orbis.example",
+    "subject": "R2026.12: rollback-plan required",
+    "body": "Hello Bruno,\n\nPlease provide rollback-plan for release R2026.12 before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+  },
+  {
+    "to": "david.petit@orbis.example",
+    "subject": "R2026.12: uat-evidence required",
+    "body": "Hello David,\n\nPlease complete uat-evidence for release R2026.12, including passed tests for TMA-1018 and TMA-1025, before 2026-12-19 10:00.\n\nThank you,\nThe Orbis project office"
+  }
+]
