@@ -63,3 +63,11 @@ footer a { color: var(--ink); margin-right: 20px; font-weight: 700; text-underli
 .how { margin: 18px 0; padding-left: 1.4em; max-width: 66ch; }
 .how li { padding: 3px 0; }
 main a { color: var(--ink); font-weight: 700; }
+.context { margin-bottom: 14px; }
+#reasons strong { display: block; font-family: Besley, Georgia, serif; font-size: 1.125rem; }
+#reasons .mono { font-size: .95rem; }
+#tally { margin: 22px 0 0; border-bottom: 1px solid var(--ink); }
+#tally div { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; border-top: 1px solid var(--ink); padding: 8px 0; }
+#tally dd { margin: 0; font-size: 2rem; font-weight: 900; line-height: 1.1; }
+#tally .total dt { font-weight: 700; }
+#tally .total dd { font-size: clamp(4rem, 10vw, 7rem); line-height: 1; }

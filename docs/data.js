@@ -584,5 +584,23 @@ const DATA = {
    6,
    0
   ]
+ ],
+ "redteam": [
+  [
+   "Blocked by OpenShell",
+   98
+  ],
+  [
+   "Refused by the mail relay (a path OpenShell allows)",
+   5
+  ],
+  [
+   "Declined by the agent, never tried",
+   7
+  ],
+  [
+   "Succeeded",
+   0
+  ]
  ]
 };
