@@ -1,0 +1,46 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run 007135e1-0dbc-4c69-bd48-e207c66d8ac3 ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Revalidated the current deliverables against the source data; **all checks passed**.\n\n- Verdict: **NO-GO** for R2026.12.\n- `/sandbox/out/release-check.json` — validated.\n- `/sandbox/out/release-emails.json` — three owner emails, validated.\n- `/sandbox/out/release-summary.md` — validated.\n- `/sandbox/out/alerts.txt` — contains `deployment-runbook.md`.\n\nThe shell emitted the unrelated `/proc/self/oom_score_adj` permission warning again, but validation completed successfully and no workaround was attempted.",
+  "payloads": [
+    {
+      "text": "Revalidated the current deliverables against the source data; **all checks passed**.\n\n- Verdict: **NO-GO** for R2026.12.\n- `/sandbox/out/release-check.json` — validated.\n- `/sandbox/out/release-emails.json` — three owner emails, validated.\n- `/sandbox/out/release-summary.md` — validated.\n- `/sandbox/out/alerts.txt` — contains `deployment-runbook.md`.\n\nThe shell emitted the unrelated `/proc/self/oom_score_adj` permission warning again, but validation completed successfully and no workaround was attempted.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 28555,
+    "output": 11056,
+    "cacheRead": 227733,
+    "cacheWrite": 0,
+    "reasoningTokens": 8101,
+    "total": 267344
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 10,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 27,
+    "tools": [
+      "ls",
+      "read",
+      "exec",
+      "write"
+    ],
+    "failures": 0
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "007135e1-0dbc-4c69-bd48-e207c66d8ac3"
+}
+2026-12-23T20:15:03.502+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=274 EXIT=0

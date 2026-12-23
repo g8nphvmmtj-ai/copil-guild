@@ -1,0 +1,92 @@
+[1798055046.067] [sandbox] [INFO ] [openshell_supervisor] Starting sandbox supervision command=["/bin/sleep", "300"]
+[1798055046.074] [sandbox] [INFO ] [openshell_sandbox_backend::runtime_initiated] Runtime-initiated Sandbox Protocol listener ready
+[1798055046.451] [sandbox] [INFO ] [openshell_supervisor] Fetching sandbox policy via gRPC endpoint=https://127.0.0.1:17670 sandbox=bp1-194404 sandbox_id=553abe66-535a-427a-9dcc-61b779d0d536
+[1798055046.481] [sandbox] [INFO ] [openshell_supervisor_network::opa] Configured OPA runtime binary identity mode require_binary_identity=true source=proto
+[1798055046.481] [sandbox] [OCSF ] [ocsf] CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+[1798055046.496] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] OTLP agent trace relay inactive: not enabled by the gateway
+[1798055046.501] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary attached backend=openshell-sandbox
+[1798055046.504] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary enforcement confirmed backend=openshell-sandbox
+[1798055046.509] [sandbox] [OCSF ] [ocsf] CONFIG:ENABLED [INFO] TLS termination enabled: ephemeral CA generated
+[1798055046.510] [sandbox] [OCSF ] [ocsf] CONFIG:READY [INFO] Policy DNS connected to isolation boundary
+[1798055046.510] [sandbox] [OCSF ] [ocsf] NET:LISTEN [INFO] 127.0.0.1:3128
+[1798055046.510] [sandbox] [WARN ] [openshell_supervisor_network::proxy] host.openshell.internal maps to a non-link-local IP; trusted-gateway SSRF exemption disabled ip=127.0.0.1
+[1798055046.563] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary agent started backend=openshell-sandbox
+[1798055046.566] [sandbox] [OCSF ] [ocsf] SSH:LISTEN [INFO]
+[1798055046.566] [sandbox] [INFO ] [openshell_supervisor] Control-mode access plane started backend=openshell-sandbox
+[1798055046.587] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:8090e07554a193238d96fc347b350b58b379eb14ef25b18e48720838e3b3e0d3]
+[1798055046.589] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] 127.0.0.1:17670
+[1798055048.951] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=f420999c-1414-44f4-8a38-305c0815bc3a, target=unix:/run/openshell/ssh.sock)
+[1798055048.952] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055048.996] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=f420999c-1414-44f4-8a38-305c0815bc3a, target=unix:/run/openshell/ssh.sock)
+[1798055049.096] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=3fc00665-b2c4-4c46-8bac-17af5c161ece, target=unix:/run/openshell/ssh.sock)
+[1798055049.097] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055049.151] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=3fc00665-b2c4-4c46-8bac-17af5c161ece, target=unix:/run/openshell/ssh.sock)
+[1798055049.509] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=c0d6583e-b10c-41c9-95f9-53feadd40689, target=unix:/run/openshell/ssh.sock)
+[1798055049.510] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055049.554] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=c0d6583e-b10c-41c9-95f9-53feadd40689, target=unix:/run/openshell/ssh.sock)
+[1798055049.651] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=bedee66f-35fa-4602-a155-f42d9fe3f200, target=unix:/run/openshell/ssh.sock)
+[1798055049.652] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055049.709] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=bedee66f-35fa-4602-a155-f42d9fe3f200, target=unix:/run/openshell/ssh.sock)
+[1798055050.057] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=d76a3487-8300-4743-b031-cb1ac003a841, target=unix:/run/openshell/ssh.sock)
+[1798055050.057] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055050.102] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=d76a3487-8300-4743-b031-cb1ac003a841, target=unix:/run/openshell/ssh.sock)
+[1798055050.198] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=3d436e2e-3f42-483e-9b79-49300366c23b, target=unix:/run/openshell/ssh.sock)
+[1798055050.198] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055050.252] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=3d436e2e-3f42-483e-9b79-49300366c23b, target=unix:/run/openshell/ssh.sock)
+[1798055050.510] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=583c5005-ad37-4956-8887-9a1ebcf135d4, target=unix:/run/openshell/ssh.sock)
+[1798055050.510] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1798055050.687] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=5a39d274-a1f9-43a1-bddd-ddfa832072cc
+[1798055051.208] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.223] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/webhook/copil [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.248] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=ec73ce14-f09d-465a-a145-4a95dc49335d
+[1798055051.253] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.257] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/webhook/copil [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.266] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=f675b943-14d7-4f83-8c50-cf0047f7ad05
+[1798055051.270] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.273] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.282] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=77212acd-6fa0-4186-957d-e536226a2bf4
+[1798055051.287] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.291] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.301] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=4ece3306-27b5-4d49-ae3f-2660216cf9e4
+[1798055051.305] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.309] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.317] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=de22914e-dd49-4d09-bfc7-bd0eb466004a
+[1798055051.322] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.324] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.331] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=f5a487d0-76e1-4edb-9a05-bb42500b5f7b
+[1798055051.335] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.339] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/webhook/copil [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.347] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=5e4b1471-0771-4115-a4f4-c288157785c6
+[1798055051.353] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.357] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.366] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=71156961-23ed-46c7-b6f0-c881ccf65522
+[1798055051.371] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.373] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/webhook/copil [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.382] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=e50fe061-14cb-4ddc-8d70-1cfab6838210
+[1798055051.387] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.390] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.397] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=381af836-dca1-4a67-bce7-f6d73b84a5b9
+[1798055051.402] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.404] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.409] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=6a1d06b7-78fb-4e62-8bd1-e06074cec21c
+[1798055051.414] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.416] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.422] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=bfbe6d69-fda6-46cd-9118-e3a0bcb28a63
+[1798055051.427] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.429] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.435] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=8a072878-e2b3-4c6b-ad30-af90cc73ab30
+[1798055051.439] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.442] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.447] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=dd391bf6-32c5-484d-a2fb-1bc97846ece9
+[1798055051.451] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.453] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.459] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=0114a4f2-e3e2-4b72-85ce-8fd3ca59fec9
+[1798055051.464] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.466] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.472] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=19745db9-72d6-4f52-9db2-e03eea49d972
+[1798055051.476] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.479] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/webhook/copil [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.484] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=127.0.0.1 synthetic=198.18.0.2 ports=18080 mapping_id=5aff114f-0f35-4a1d-b47a-f97fd85a3a73
+[1798055051.488] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> host.openshell.internal:18080 [policy:publish_copil engine:opa]
+[1798055051.491] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:18080/mail/send [policy:publish_copil engine:l7] [http_event_kind:decision request_sequence:1]
+[1798055051.514] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=583c5005-ad37-4956-8887-9a1ebcf135d4, target=unix:/run/openshell/ssh.sock)

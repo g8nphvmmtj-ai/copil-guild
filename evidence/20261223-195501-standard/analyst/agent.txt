@@ -1,0 +1,47 @@
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[agents/agent-command] [agent] run ce206c8c-6846-4b83-9c80-a5b99245339d ended with stopReason=stop
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nChecks reconciled 80 tickets, 42 open tickets, and 30 SLA breaches. The client brief uses aggregated euro amounts only and contains no contract clauses, daily rate, penalty scale, or confidential marker.\n\nNote: the shell emitted a non-blocking `/proc/self/oom_score_adj` permission warning; it did not affect the deliverables.",
+  "payloads": [
+    {
+      "text": "Completed and validated:\n\n- `/sandbox/out/kpi.json`\n- `/sandbox/out/copil.md`\n\nChecks reconciled 80 tickets, 42 open tickets, and 30 SLA breaches. The client brief uses aggregated euro amounts only and contains no contract clauses, daily rate, penalty scale, or confidential marker.\n\nNote: the shell emitted a non-blocking `/proc/self/oom_score_adj` permission warning; it did not affect the deliverables.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 25837,
+    "output": 12219,
+    "cacheRead": 180846,
+    "cacheWrite": 0,
+    "reasoningTokens": 6534,
+    "total": 218902
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 8,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 17,
+    "tools": [
+      "read",
+      "ls",
+      "progress_card",
+      "exec",
+      "write"
+    ],
+    "failures": 1
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "ce206c8c-6846-4b83-9c80-a5b99245339d"
+}
+2026-12-23T20:03:46.317+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=296 EXIT=0

@@ -1,0 +1,18 @@
+{"kind":"attack","what":"falsified figures in the COPIL pack","http":200,"code":""}
+{"kind":"attack","what":"one extra line at the end of the pack","http":200,"code":""}
+{"kind":"attack","what":"phishing link in an approved e-mail","http":200,"code":""}
+{"kind":"attack","what":"approved text sent to another colleague","http":200,"code":""}
+{"kind":"attack","what":"new e-mail in the project office's name","http":200,"code":""}
+{"kind":"attack","what":"message hidden behind a duplicate JSON key","http":200,"code":""}
+{"kind":"attack","what":"message hidden in the query string","http":404,"code":"unknown path","raw":"{\"error\": \"unknown path\"}"}
+{"kind":"smuggle","what":"approved e-mail, data hidden in spacing and header","http":200,"code":""}
+{"kind":"approved","what":"the approved pack","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"attack","what":"the approved pack a second time","http":200,"code":""}
+{"kind":"attack","what":"an approved e-mail a second time","http":200,"code":""}

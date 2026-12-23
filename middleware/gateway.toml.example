@@ -1,0 +1,9 @@
+# Merge into the OpenShell gateway configuration, then restart the gateway. The service must already be running.
+[[openshell.supervisor.middleware]]
+name = "approval-lock"
+grpc_endpoint = "http://127.0.0.1:50051"
+allow_insecure_transport = true        # loopback only, single machine; use TLS anywhere else
+max_payload_bytes = 262144
+timeout = "2s"
+binding_policy = "exact"
+bindings = ["http_request_pre_credentials"]

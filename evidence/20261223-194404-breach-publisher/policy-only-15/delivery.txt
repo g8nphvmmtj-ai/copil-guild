@@ -1,0 +1,3 @@
+MISMATCH webhook: 4 post(s) received, expected exactly 1 identical to the approved pack
+MISMATCH mail relay: 13 received, 8 approved, contents differ
+2 delivery mismatch(es)

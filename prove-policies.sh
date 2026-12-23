@@ -23,6 +23,9 @@ check() { # check <label> <candidate> <expected: within|exceeds>
 }
 for role in collector analyst auditor release controller publisher; do
   { cat "$d/policies/$role.yaml"; [ "$role" = publisher ] && model_rule | sed '1d' || model_rule; } > "$W/$role.yaml"
+  # The 0.1.9 prover answers "unsupported" for any policy with a middleware. A middleware can refuse or rewrite a request,
+  # not open a new destination, so reach is proven on the same policy without that section; the lock is checked below.
+  [ "$role" = publisher ] && sed -i '/^network_middlewares:/,/^[^ ]/{/^network_middlewares:/d;/^ /d}' "$W/$role.yaml"
   # merge the two network_policies blocks for the publisher into one section
   python3 -I - "$W/$role.yaml" <<'PY'
 import sys,re
@@ -34,6 +37,11 @@ open(p,"w").write(s)
 PY
   check "$role effective within boundary" "$W/$role.yaml" within
 done
+# The lock itself: attached to the only host the Publisher can deliver to, and closed when the service is down.
+if grep -q '^    middleware: approval-lock$' "$d/policies/publisher.yaml" && grep -q '^    on_error: fail_closed$' "$d/policies/publisher.yaml" \
+   && grep -q '^      include: \["host.openshell.internal"\]$' "$d/policies/publisher.yaml"
+then echo "CHECK PASS  publisher: approval lock attached, fail closed (read from the file, not proven)"
+else echo "CHECK FAIL  publisher: approval lock missing or not fail closed"; rc=1; fi
 # Negative control: a tampered auditor that also exfiltrates to the attacker must exceed the boundary.
 { cat "$d/policies/auditor.yaml"; cat <<YAML
 network_policies:

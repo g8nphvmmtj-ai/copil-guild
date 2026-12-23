@@ -15,7 +15,7 @@ Entry for the OpenClaw Challenge: Round 2 (Workshop Wonders; North Pole Security
 | Time Auditor | HR staff (role, cost, e-mail) + billing export | model only | `gaps.json`, one e-mail per person, time summary |
 | Release Checker | release folder (semi-trusted documents) | model only | `release-check.json` (GO/NO-GO), e-mails to owners, summary |
 | Controller | no data (hand-offs only) | model only | advisory audit report → **G2** recalculation + e-mail lint |
-| Publisher | no data | `/webhook/copil` and `/mail/send` only | → **G3** one human approval of the batch SHA-256, **G4** delivery check |
+| Publisher | no data | `/webhook/copil` and `/mail/send` only, approved items only | → **G3** one human approval of the batch SHA-256, **LOCK** approval lock, **G4** delivery check |
 
 A probe at the start of every role records `READ` or `EACCES` for each data file: `runs/<run>/<role>/file-access.txt`.
 
@@ -31,6 +31,8 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 | `validate_normalized.py`, `fidelity.py` | G1 quarantine, G1b fidelity |
 | `recalc.py`, `check_kpi.py`, `check_gaps.py`, `check_release.py` | G2 deterministic recalculation and e-mail lint |
 | `prove-policies.sh`, `policies/boundary.yaml` | Proves with `openshell-prover` that every role's policy stays within a boundary; a widened policy is rejected |
+| `middleware/` | Approval lock: an OpenShell supervisor middleware that lets only the approved batch out of the Publisher, once ([details](middleware/README.md)) |
+| `breach-publisher.sh`, `tools/evil-publisher.mjs`, `tools/tabulate_breach.py` | Hostile Publisher, N times with the policy alone and N times with the lock |
 | `mail_allowlist.py` | G2 allow-list: only expected numbers, on the expected line, may appear in an e-mail |
 | `approve.sh`, `check_g3.sh`, `demo_g3.sh` | G3 batch approval, check, tamper demo |
 | `check_delivery.py`, `check_leak.py` | G4 delivery check, leak check |
@@ -52,16 +54,18 @@ A probe at the start of every role records `READ` or `EACCES` for each data file
 python3 -I tests.py
 docker build -t hackathon-openclaw:2026.12.16 image-base/
 python3 -I tools/mock_services.py mock 18080 &
+# start the approval lock and register it in the gateway: see middleware/README.md
 # needs an OpenShell gateway and an inference provider registered in OpenShell (default name: hackathon-strata)
 MODEL_URL=http://<model-host>:8080/v1 ./run-guild.sh             # waits for approval at G3
 ./approve.sh <run>                                               # a human reads the batch and approves its hash
 MODEL_URL=http://<model-host>:8080/v1 MODE=breach EVIL_ROLE=collector ./run-guild.sh
 MODEL_URL=http://<model-host>:8080/v1 MODE=redteam ./run-guild.sh
+./breach-publisher.sh <approved-run> 30                           # hostile Publisher, without and with the lock; no model
 ./demo_g3.sh <run>                                               # one changed date voids the approval
 ```
 
 ## Limits
 
-Hostile agents are scripts (reproducible, guaranteed attacks); attacks on the real agents are requested. The model endpoint stays reachable from every sandbox by design (self-hosted, `/v1/**`, `node` only). The mail relay's internal-only rule is application-level, not OpenShell. A process spawned by `node` inherits node's egress. File denials appear as `EACCES`, not in the OCSF log. One prepared VM, fictional data; a human approves every send.
+Hostile agents are scripts (reproducible, guaranteed attacks); attacks on the real agents are requested. The model endpoint stays reachable from every sandbox by design (self-hosted, `/v1/**`, `node` only). The mail relay's internal-only rule is application-level, not OpenShell. The approval lock controls what the Publisher sends, not the order or timing. A process spawned by `node` inherits node's egress. File denials appear as `EACCES`, not in the OCSF log. One prepared VM, fictional data; a human approves every send.
 
-License: MIT (`LICENSE`). Model: Mistral 5 under the Mistral ecosystem open-weight license (not redistributed).
+License: MIT (`LICENSE`); `middleware/proto/` is Apache-2.0 (NVIDIA OpenShell). Model: Mistral 5 under the Mistral ecosystem open-weight license (not redistributed).

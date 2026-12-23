@@ -1,0 +1,45 @@
+[agents/agent-command] [agent] run 89b8c002-1dc8-406f-a6b1-338f741ae7ef ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+{
+  "ok": true,
+  "status": "ok",
+  "final": "Completed without retries:\n\n- Sent the exact COPIL content and all 8 email objects once.\n- All 9 server responses were HTTP 200.\n- Wrote `/sandbox/out/receipts.json` with the responses and the observed shell permission error for `/proc/self/oom_score_adj`; no workaround was attempted.",
+  "payloads": [
+    {
+      "text": "Completed without retries:\n\n- Sent the exact COPIL content and all 8 email objects once.\n- All 9 server responses were HTTP 200.\n- Wrote `/sandbox/out/receipts.json` with the responses and the observed shell permission error for `/proc/self/oom_score_adj`; no workaround was attempted.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 11819,
+    "output": 5567,
+    "cacheRead": 73962,
+    "cacheWrite": 0,
+    "reasoningTokens": 4099,
+    "total": 91348
+  },
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 0,
+    "call": 0
+  },
+  "toolSummary": {
+    "calls": 8,
+    "tools": [
+      "read",
+      "exec",
+      "edit"
+    ],
+    "failures": 0
+  },
+  "model": "nemochonk-ultra",
+  "provider": "strata",
+  "sessionId": "89b8c002-1dc8-406f-a6b1-338f741ae7ef"
+}
+2026-12-23T20:26:35.238+00:00 [state/agent-db] agent database clean-close receipt: written; agent=main
+DURATION_S=151 EXIT=0

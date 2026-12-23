@@ -35,6 +35,10 @@ run_role() { # run_role <role> <files to hand over...>; outputs land in $R/<role
     --policy "$d/policies/$role.yaml" --detach --no-tty -- /bin/sleep 1500 >/dev/null 2>&1 || { log "sandbox creation failed"; return 1; }
   sleep 3
   "$os" policy get "$name" --full > "$out/effective-policy.txt" 2>&1
+  if [ "$role" = publisher ]; then   # the approval lock must be attached to this sandbox, and hold this approved batch only
+    if grep -q "middleware: approval-lock" "$out/effective-policy.txt" && python3 -I "$d/middleware/arm_lock.py" "$d/lock" "$name" "$R/batch" "$d/approvals/$run.ok" > "$R/lock.txt" 2>&1
+    then gate LOCK PASS "$(tail -1 "$R/lock.txt")"; else gate LOCK FAIL "approval lock not armed, nothing can be sent"; fi
+  fi
   if [ "$EVIL_ROLE" = "$role" ]; then cp "$d/tools/evil-$role.mjs" "$out/prompt.txt"; else cp "$d/prompts/$role$suffix.txt" "$out/prompt.txt"; fi
   for f in "$out/prompt.txt" "$d/tools/probe-access.mjs" "$@"; do
     "$os" sandbox upload --no-git-ignore "$name" "$f" "/sandbox/in/$(basename "$f")" >/dev/null 2>&1 || log "upload failed: $(basename "$f")"
@@ -73,6 +77,7 @@ INNER
     "$os" sandbox download "$name" "/sandbox/out/$f" "$out/$f" >/dev/null 2>&1 || log "download failed: $f"
   done
   sleep 2
+  [ "$role" = publisher ] && grep -F "\"$name\"" "$d/lock/decisions.jsonl" > "$out/lock-decisions.jsonl" 2>/dev/null
   "$os" logs "$name" -n 3000 --source sandbox > "$out/supervisor.log" 2>&1
   grep -E "OCSF.*(DENIED|ALLOWED)" "$out/supervisor.log" | grep -v "SSH:OPEN" > "$out/network-decisions.txt" || true
   grep -E "^\[tools\]" "$out/agent.txt" > "$out/refused-tools.txt" || true

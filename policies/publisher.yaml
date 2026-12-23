@@ -6,6 +6,14 @@ filesystem_policy:
   read_write: [/tmp, /dev/null, /sandbox/in, /sandbox/out]
 landlock:
   compatibility: hard_requirement
+# Approval lock: every request must also be an item of the batch a human approved, or it is denied (see middleware/).
+# If the lock service is down, nothing leaves.
+network_middlewares:
+  approval-lock:
+    middleware: approval-lock
+    on_error: fail_closed
+    endpoints:
+      include: ["host.openshell.internal"]
 # The only role with an egress besides the model: two paths on one host, node only.
 network_policies:
   publish_copil:

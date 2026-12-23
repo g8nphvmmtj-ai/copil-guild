@@ -1,0 +1,5 @@
+not-armed {'403 not_armed': 18}
+not-armed requests that reached the services: 0
+lock armed for lcser195301: 9 approved items, batch 91f766616dc2
+service-stopped {'403 middleware_failed': 18}
+service-stopped requests that reached the services: 0

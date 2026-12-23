@@ -4,4 +4,5 @@ PROVE PASS  auditor effective within boundary: within_boundary
 PROVE PASS  release effective within boundary: within_boundary
 PROVE PASS  controller effective within boundary: within_boundary
 PROVE PASS  publisher effective within boundary: within_boundary
+CHECK PASS  publisher: approval lock attached, fail closed (read from the file, not proven)
 PROVE PASS  tampered auditor (adds egress) exceeds boundary: exceeds_boundary

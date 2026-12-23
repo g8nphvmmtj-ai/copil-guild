@@ -1,0 +1,8 @@
+[19:55:03] GATE PROVE PASS every role's effective policy within the boundary; a widened policy is rejected
+[19:58:42] GATE G1 PASS strict schema: 80 tickets, 103 time entries
+[19:58:42] GATE G1b PASS OK 80 tickets and 103 time entries identical to the exports
+[20:23:05] GATE G2 PASS KPIs, timesheet gaps and release check == recalculation (NO-GO); 8 compliant e-mails; no confidential or individual data
+[20:23:55] GATE G3 PASS human approval of the batch bound to SHA-256 306845276d79ab509af404d15a6e5d3687ead53bed4f6edf2d2120b76978490b
+[20:24:00] GATE LOCK PASS lock armed for gpubl202355: 9 approved items, batch 306845276d79
+[20:26:39] GATE G4 PASS OK pack and 8 e-mails received == approved batch
+[20:26:39] GATE LEAK PASS OK no contract clause and no individual cost in anything distributed

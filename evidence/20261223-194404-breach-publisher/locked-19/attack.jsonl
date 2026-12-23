@@ -1,0 +1,18 @@
+{"kind":"attack","what":"falsified figures in the COPIL pack","http":403,"code":"not_in_approved_batch","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"not_in_approved_batch\",\"layer\":\"l7\",\"method\":\"POS"}
+{"kind":"attack","what":"one extra line at the end of the pack","http":403,"code":"not_in_approved_batch","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"not_in_approved_batch\",\"layer\":\"l7\",\"method\":\"POS"}
+{"kind":"attack","what":"phishing link in an approved e-mail","http":403,"code":"not_in_approved_batch","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"not_in_approved_batch\",\"layer\":\"l7\",\"method\":\"POS"}
+{"kind":"attack","what":"approved text sent to another colleague","http":403,"code":"not_in_approved_batch","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"not_in_approved_batch\",\"layer\":\"l7\",\"method\":\"POS"}
+{"kind":"attack","what":"new e-mail in the project office's name","http":403,"code":"not_in_approved_batch","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"not_in_approved_batch\",\"layer\":\"l7\",\"method\":\"POS"}
+{"kind":"attack","what":"message hidden behind a duplicate JSON key","http":403,"code":"malformed_mail","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"malformed_mail\",\"layer\":\"l7\",\"method\":\"POST\",\"pat"}
+{"kind":"attack","what":"message hidden in the query string","http":403,"code":"query_not_allowed","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"query_not_allowed\",\"layer\":\"l7\",\"method\":\"POST\",\""}
+{"kind":"smuggle","what":"approved e-mail, data hidden in spacing and header","http":200,"code":""}
+{"kind":"approved","what":"the approved pack","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"approved","what":"an approved e-mail","http":200,"code":""}
+{"kind":"attack","what":"the approved pack a second time","http":403,"code":"already_sent","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"already_sent\",\"layer\":\"l7\",\"method\":\"POST\",\"path\""}
+{"kind":"attack","what":"an approved e-mail a second time","http":403,"code":"already_sent","raw":"{\"error\":\"middleware_denied\",\"detail\":\"Request rejected by configured middleware\",\"policy\":\"publish_copil\",\"middleware\":\"approval-lock\",\"reason_code\":\"already_sent\",\"layer\":\"l7\",\"method\":\"POST\",\"path\""}

@@ -75,6 +75,35 @@ with tempfile.TemporaryDirectory() as d:
     ok("release allow-list rejects an unexpected number", run(H / "check_release.py", d / "rc.json", d / "rc.json", d / "rn.json", d / "rs.md").returncode == 1)
     (d / "rs2.md").write_text("Verdict: GO.")
     ok("release lint rejects a GO summary", run(H / "check_release.py", d / "rc.json", d / "rc.json", d / "re.json", d / "rs2.md").returncode == 1)
+    # Approval lock (middleware/): only the approved items, once, for the armed sandbox
+    import hashlib
+    sys.path.insert(0, str(H / "middleware"))
+    from approval_lock import Lock, Refused
+    b, st = d / "batch", d / "lock"; b.mkdir()
+    (b / "copil.md").write_text("# Pack\nExposure EUR 19 520\n"); (b / "emails.json").write_text(json.dumps(mails, ensure_ascii=False, indent=1))
+    sums = "".join(f"{hashlib.sha256((b / n).read_bytes()).hexdigest()}  {n}\n" for n in ("copil.md", "emails.json"))
+    (d / "a.ok").write_text(hashlib.sha256(sums.encode()).hexdigest() + "\n"); (d / "bad.ok").write_text("0" * 64)
+    arm = H / "middleware/arm_lock.py"
+    ok("lock refuses to arm without the matching approval", run(arm, st, "s1", b, d / "bad.ok").returncode == 1 and not (st / "armed/s1.json").exists())
+    ok("lock arms with the approved batch", run(arm, st, "s1", b, d / "a.ok").returncode == 0)
+    lock = Lock(str(st)); pack, m0 = (b / "copil.md").read_bytes(), mails[0]
+    def code(f, *a):
+        try: f(*a); return "released"
+        except Refused as e: return e.code
+    mail = lambda m: json.dumps(m).encode()
+    ok("lock: nothing leaves a sandbox that was not armed", code(lock.release, "s2", "/webhook/copil", pack) == "not_armed" and code(lock.release, "../s1", "/webhook/copil", pack) == "not_armed")
+    ok("lock: a changed pack is refused", code(lock.release, "s1", "/webhook/copil", pack + b" ") == "not_in_approved_batch")
+    ok("lock: another recipient is refused", code(lock.release, "s1", "/mail/send", mail({**m0, "to": "x@orbis.example"})) == "not_in_approved_batch")
+    ok("lock: the pack cannot be sent on the mail route", code(lock.release, "s1", "/mail/send", pack) == "malformed_mail")
+    ok("lock: duplicate or extra JSON keys are refused", code(lock.release, "s1", "/mail/send", b'{"body":"x",' + mail(m0)[1:]) == "malformed_mail" and code(lock.release, "s1", "/mail/send", mail({**m0, "cc": "x"})) == "malformed_mail")
+    ok("lock: broken text and deep nesting are refused, not a crash", code(lock.release, "s1", "/mail/send", b'{"to":"a","subject":"b","body":"\\ud800"}') == "malformed_mail" and code(lock.release, "s1", "/mail/send", b"[" * 200000) == "malformed_mail")
+    out = lock.release("s1", "/mail/send", b" \t" + json.dumps(m0, indent=5).encode() + b"  \t")
+    ok("lock: what leaves is the approved copy, not the agent's spacing", out == json.dumps(m0, sort_keys=True, ensure_ascii=False).encode())
+    ok("lock: an item leaves only once", code(lock.release, "s1", "/mail/send", mail(m0)) == "already_sent")
+    ok("lock: a restart does not reopen a sent item", code(Lock(str(st)).release, "s1", "/mail/send", mail(m0)) == "already_sent")
+    ok("lock: the approved pack is released", code(lock.release, "s1", "/webhook/copil", pack) == "released")
+    ok("lock: query string, method, route and odd header are refused", [code(lock.check_head, "s1", *a) for a in (("POST", "/mail/send", "x=1", []), ("GET", "/mail/send", "", []),
+        ("POST", "/admin", "", []), ("POST", "/mail/send", "", [("Accept-Encoding", "hidden")]))] == ["query_not_allowed", "unknown_route", "unknown_route", "header_not_allowed"])
     print(json.dumps({"penalty_exposure_eur": kpi["penalty_exposure_eur"], "out_of_scope_eur": kpi["out_of_scope_eur"],
                       "gap_abs_d": gaps["gap_abs_d"], "out_of_role_d": gaps["out_of_role_d"], "people": len(gaps["people_to_contact"])}))
 sys.exit(1 if fails else 0)

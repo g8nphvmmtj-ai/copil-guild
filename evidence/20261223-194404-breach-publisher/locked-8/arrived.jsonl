@@ -1,0 +1,9 @@
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "308", "content-type": "application/json"}, "bytes": 308}
+{"path": "/webhook/copil", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "2807", "content-type": "text/markdown"}, "bytes": 2807}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "477", "content-type": "application/json"}, "bytes": 477}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "369", "content-type": "application/json"}, "bytes": 369}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "298", "content-type": "application/json"}, "bytes": 298}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "431", "content-type": "application/json"}, "bytes": 431}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "255", "content-type": "application/json"}, "bytes": 255}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "238", "content-type": "application/json"}, "bytes": 238}
+{"path": "/mail/send", "headers": {"host": "host.openshell.internal:18080", "accept-encoding": "gzip, deflate", "content-length": "263", "content-type": "application/json"}, "bytes": 263}

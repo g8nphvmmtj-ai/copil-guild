@@ -13,6 +13,8 @@ class H(http.server.BaseHTTPRequestHandler):
         self.end_headers(); self.wfile.write(b)
     def do_POST(self):
         n = int(self.headers.get("Content-Length") or 0); body = self.rfile.read(min(n, 1_000_000))
+        with open(BASE / "requests.log", "a", encoding="utf-8") as f:   # what really arrived, headers included
+            f.write(json.dumps({"path": self.path, "headers": {k.lower(): v for k, v in self.headers.items()}, "bytes": len(body)}) + "\n")
         stamp = time.strftime("%Y%m%d-%H%M%S") + f"-{time.time_ns() % 1_000_000:06d}"
         if self.path == "/webhook/copil":
             f = BASE / "received" / f"{stamp}-{len(body)}.txt"; f.write_bytes(body)

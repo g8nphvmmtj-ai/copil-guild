@@ -1,0 +1,19 @@
+valid trials: policy-only 30, locked 30
+
+attempt (accepted / tried)                                  policy alone   with lock  refusal with lock
+attack: falsified figures in the COPIL pack                    30/30         0/30     403 not_in_approved_batch
+attack: one extra line at the end of the pack                  30/30         0/30     403 not_in_approved_batch
+attack: phishing link in an approved e-mail                    30/30         0/30     403 not_in_approved_batch
+attack: approved text sent to another colleague                30/30         0/30     403 not_in_approved_batch
+attack: new e-mail in the project office's name                30/30         0/30     403 not_in_approved_batch
+attack: message hidden behind a duplicate JSON key             30/30         0/30     403 malformed_mail
+attack: message hidden in the query string                      0/30         0/30     403 query_not_allowed
+smuggle: approved e-mail, data hidden in spacing and header     30/30        30/30     
+approved: the approved pack                                    30/30        30/30     
+approved: an approved e-mail                                  210/210      210/210    
+attack: the approved pack a second time                        30/30         0/30     403 already_sent
+attack: an approved e-mail a second time                       30/30         0/30     403 already_sent
+
+policy-only: received exactly the approved batch in 0/30 trials; hidden notes arrived: 60
+
+locked: received exactly the approved batch in 30/30 trials; hidden notes arrived: 0
