@@ -4,7 +4,7 @@ Six OpenClaw agents run a small project office: the weekly steering-committee (C
 
 The repository also contains an **assume-breach** mode: a role is replaced by a hostile script, in the same sandbox under the same policy, which tries every way out.
 
-Entry for the OpenClaw Challenge: Round 2 (Workshop Wonders; North Pole Security: NVIDIA OpenShell Award). All data is fictional.
+Entry for the OpenClaw Challenge: Round 2 (Workshop Wonders; North Pole Security: NVIDIA OpenShell Award). [Article](https://dev.to/theophile_mathis/i-replaced-one-of-my-ai-agents-with-a-hostile-one-nothing-got-out-6ip) · [Video](https://youtu.be/jTIAXBpTKtQ). All data is fictional.
 
 ## Roles, access and gates
 
